@@ -273,6 +273,11 @@
     ],
     "news": [
      {
+      "title": "Nye regler fra EU om krisehåndtering av banker gjennomføres i CRR/CRD-forskriften og finansforetaksforskriften",
+      "date": "2026-11-30",
+      "url": "https://www.regjeringen.no/no/aktuelt/nye-regler-fra-eu-om-krisehandtering-av-banker-gjennomfores-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195339/"
+     },
+     {
       "title": "Regjeringen ønsker innspill til Finansmarkedsmeldingen 2027",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-innspill-til-finansmarkedsmeldingen-2027/id3195108/"
@@ -281,11 +286,6 @@
       "title": "Fremmer lovforslag om felleseuropeisk individuelt pensjonsprodukt",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/fremmer-lovforslag-om-felleseuropeisk-individuelt-pensjonsprodukt/id3194901/"
-     },
-     {
-      "title": "Nytt kapitalkravsregelverk for verdipapirforetak trer i kraft 1. januar 2027",
-      "date": "2026-11-27",
-      "url": "https://www.regjeringen.no/no/aktuelt/nytt-kapitalkravsregelverk-for-verdipapirforetak-trer-i-kraft-1.-januar-2027/id3194903/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fin/id216/",
@@ -7672,6 +7672,13 @@
  "nytt": [
   {
    "d": "2026-11-30",
+   "t": "nyhet",
+   "ministry": "fin",
+   "title": "Nye regler fra EU om krisehåndtering av banker gjennomføres i CRR/CRD-forskriften og finansforetaksforskriften",
+   "url": "https://www.regjeringen.no/no/aktuelt/nye-regler-fra-eu-om-krisehandtering-av-banker-gjennomfores-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195339/"
+  },
+  {
+   "d": "2026-11-30",
    "t": "ny",
    "id": "200560",
    "title": "Ny saldering av statsbudsjettet 2026",
@@ -12851,27 +12858,15 @@
    "committee": "Kontroll- og konstitusjonskomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200441"
-  },
-  {
-   "d": "2026-10-07",
-   "t": "status",
-   "id": "200442",
-   "title": "Statsbudsjettet 2027 – Helse- og omsorgskomiteen",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Helse- og omsorgskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200442"
   }
  ],
  "status": {
-  "ranAt": "2026-11-30T15:36:58.759Z",
+  "ranAt": "2026-11-30T17:28:28.439Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 16
+  "newEvents": 1
  },
  "tema": {
   "tema": [
@@ -13374,7 +13369,7 @@
    }
   },
   "tall": {
-   "ranAt": "2026-11-23T16:29:11.980Z",
+   "ranAt": "2026-11-30T17:26:22.591Z",
    "stats": [
     {
      "id": "kpi",
