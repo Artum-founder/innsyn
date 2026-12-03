@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-03",
  "gov": {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-03",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -177,6 +177,11 @@
     ],
     "news": [
      {
+      "title": "Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/"
+     },
+     {
       "title": "Noreg og Sverige inngår felles avtale om skybaserte tryggingstenester",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-sverige-inngar-felles-avtale-om-skybaserte-tryggingstenester/id3195221/"
@@ -185,11 +190,6 @@
       "title": "Staten satser på KI-opplæring",
       "date": "2026-11-25",
       "url": "https://www.regjeringen.no/no/aktuelt/staten-satser-pa-ki-opplaring/id3194807/"
-     },
-     {
-      "title": "Regjeringen vil styrke nødnummertjenestene",
-      "date": "2026-11-20",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-styrke-nodnummertjenestene/id3194192/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/dfd/id810/",
@@ -225,6 +225,11 @@
     ],
     "news": [
      {
+      "title": "Nye krav til måling og avregning av naturgass",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/"
+     },
+     {
       "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 49",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-49/id3195204/"
@@ -233,11 +238,6 @@
       "title": "Viktig gjennomslag for norsk vannkraft",
       "date": "2026-11-26",
       "url": "https://www.regjeringen.no/no/aktuelt/viktig-gjennomslag-for-norsk-vannkraft/id3195036/"
-     },
-     {
-      "title": "Møte med Nord-Fosen siida",
-      "date": "2026-11-23",
-      "url": "https://www.regjeringen.no/no/aktuelt/mote-med-nord-fosen-siida/id3194546/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ed/id750/",
@@ -321,6 +321,11 @@
     ],
     "news": [
      {
+      "title": "79 millioner kroner til forskning for et mer datadrevet forsvar",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
+     },
+     {
       "title": "Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi",
       "date": "2026-11-30",
       "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/"
@@ -329,11 +334,6 @@
       "title": "Styrker det norsk-ukrainske sikkerhetssamarbeidet",
       "date": "2026-11-24",
       "url": "https://www.regjeringen.no/no/aktuelt/styrker-det-norsk-ukrainske-sikkerhetssamarbeidet/id3194577/"
-     },
-     {
-      "title": "Den ukrainske forsvarsministeren er i Norge",
-      "date": "2026-11-24",
-      "url": "https://www.regjeringen.no/no/aktuelt/den-ukrainske-forsvarsministeren-er-i-norge/id3194547/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fd/id380/",
@@ -513,6 +513,11 @@
     ],
     "news": [
      {
+      "title": "Godkjenner boliger i Sarpsborg",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/"
+     },
+     {
       "title": "Husbanken lanserer rettleiar om bustadsosialt arbeid",
       "date": "2026-11-30",
       "url": "https://www.regjeringen.no/no/aktuelt/husbanken-lanserer-rettleiar-om-bustadsosialt-arbeid/id3195157/"
@@ -521,11 +526,6 @@
       "title": "Foreslår nye verktøy for å regulere korttidsutleie",
       "date": "2026-11-25",
       "url": "https://www.regjeringen.no/no/aktuelt/foreslar-nye-verktoy-for-a-regulere-korttidsutleie/id3194812/"
-     },
-     {
-      "title": "Møte med Nord-Fosen siida",
-      "date": "2026-11-23",
-      "url": "https://www.regjeringen.no/no/aktuelt/mote-med-nord-fosen-siida/id3194546/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kdd/id504/",
@@ -615,19 +615,19 @@
     ],
     "news": [
      {
+      "title": "Statsråden møtte studenter fra hele landet",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/"
+     },
+     {
+      "title": "79 millioner kroner til forskning for et mer datadrevet forsvar",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
+     },
+     {
       "title": "Skal forske på hvordan KI endrer kulturlivet",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/skal-forske-pa-hvordan-ki-endrer-kulturlivet/id3195035/"
-     },
-     {
-      "title": "Tettere nordisk samarbeid om kvanteteknologi",
-      "date": "2026-11-26",
-      "url": "https://www.regjeringen.no/no/aktuelt/tettere-nordisk-samarbeid-om-kvanteteknologi/id3194946/"
-     },
-     {
-      "title": "Regjeringa godkjenner lærarutdanningspilot på Stord og i Haugesund: Viktig for rekrutteringa til læraryrket",
-      "date": "2026-11-26",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-godkjenner-lararutdanningspilot-pa-stord-og-i-haugesund-viktig-for-rekrutteringa-til-lararyrket/id3194943/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kd/id586/",
@@ -716,19 +716,19 @@
     ],
     "news": [
      {
+      "title": "Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/"
+     },
+     {
+      "title": "Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/"
+     },
+     {
       "title": "Regjeringen vil doble drivstofflagrene",
       "date": "2026-12-01",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-doble-drivstofflagrene/id3195432/"
-     },
-     {
-      "title": "Fiskeri- og havministeren samlet havnene om sikkerhet og beredskap i Tromsø",
-      "date": "2026-12-01",
-      "url": "https://www.regjeringen.no/no/aktuelt/fiskeri-og-havministeren-samlet-havnene-om-sikkerhet-og-beredskap-i-tromso/id3195357/"
-     },
-     {
-      "title": "Åpner ny rakettfabrikk: – Viktig for Europas tilgang til verdensrommet",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/apner-ny-rakettfabrikk-viktig-for-europas-tilgang-til-verdensrommet/id3195304/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -764,6 +764,11 @@
     ],
     "news": [
      {
+      "title": "Vil styrke jernbanesikkerheten",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/"
+     },
+     {
       "title": "Mo i Rana: Regjeringa vil gjere nye Mo i Rana lufthamn mindre sårbar for satellittforstyrringar",
       "date": "2026-11-20",
       "url": "https://www.regjeringen.no/no/aktuelt/mo-i-rana-regjeringa-vil-gjere-nye-mo-i-rana-lufthamn-mindre-sarbar-for-satellittforstyrringar/id3194161/"
@@ -772,11 +777,6 @@
       "title": "Tiltak for betre reiseopplevingar for flypassasjerar med nedsett funksjonsevne",
       "date": "2026-11-20",
       "url": "https://www.regjeringen.no/no/aktuelt/tiltak-for-betre-reisopplevingar-for-flypassasjerar-med-nedsett-funksjonsevne/id3194167/"
-     },
-     {
-      "title": "Ekstern rapport: Tiltak for bedre styring av store jernbaneprosjekter",
-      "date": "2026-11-19",
-      "url": "https://www.regjeringen.no/no/aktuelt/ekstern-rapport-tiltak-for-bedre-styring-av-store-jernbaneprosjekter/id3193974/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/sd/id791/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
-      "title": "Noreg trappar opp kampen mot korrupsjon og økonomisk kriminalitet",
-      "date": "2026-12-01",
-      "url": "https://www.regjeringen.no/no/aktuelt/noreg-trappar-opp-kampen-mot-korrupsjon-og-okonomisk-kriminalitet/id3195342/"
+      "title": "Norge gir 1,4 milliarder kroner i humanitær støtte til Ukraina",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-14-milliarder-kroner-i-humanitar-stotte-til-ukraina/id3195580/"
      },
      {
-      "title": "Global helse i endring - en samtale mellom Erna Solberg, Helen Clark og Åsmund Aukrust",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/global-helse-i-endring-en-samtale-mellom-erna-solberg-helen-clark-og-asmund-aukrust/id3195298/"
+      "title": "Nye handelsmoglegheiter i Brasil",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/nye-handelsmoglegheiter-i-brasil/id3195506/"
      },
      {
-      "title": "Uttalelse fra utenriksminister Eide på Den internasjonale solidaritetsdagen for det palestinske folk",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-eide-pa-den-internasjonale-solidaritetsdagen-for-det-palestinske-folk/id3195294/"
+      "title": "Utviklingsminister Aukrust besøkjer Jordan",
+      "date": "2026-12-02",
+      "url": "https://www.regjeringen.no/no/aktuelt/utviklingsminister-aukrust-besokjer-jordan/id3195406/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-03",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -1125,7 +1125,9 @@
     "ministry": "fin",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Statslån",
+     "Statsbudsjettet",
+     "Trygder"
     ],
     "updated": "2026-11-30",
     "decided": "",
@@ -1167,8 +1169,35 @@
     "ministry": "fin",
     "proposer": "",
     "topics": [
+     "Forurensning",
+     "Vegtrafikk",
+     "Forsikring",
+     "Skattefradrag",
      "Skatter",
-     "Avgifter"
+     "Landbruksprodukter",
+     "Elektrisitet",
+     "Olje og gass",
+     "Avgifter",
+     "Merverdiavgift",
+     "Toll",
+     "Banker",
+     "Utenrikshandel",
+     "Luftfart",
+     "Næringsliv",
+     "Bergverk",
+     "Jordbruk",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Sjøfart",
+     "Kommunikasjonsteknologi",
+     "Lokalforvaltning",
+     "Statsbudsjettet",
+     "Trygder",
+     "Finanser",
+     "Folkehelse",
+     "Rusmidler",
+     "Distriktspolitikk",
+     "Industri"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1189,8 +1218,9 @@
     "ministry": "fin",
     "proposer": "",
     "topics": [
-     "Skatter",
-     "Avgifter"
+     "Havbruk",
+     "Kommunikasjonsteknologi",
+     "Statsbudsjettet"
     ],
     "updated": "2026-10-07",
     "decided": "",
@@ -1233,8 +1263,51 @@
     "ministry": "fin",
     "proposer": "",
     "topics": [
+     "Samferdsel",
+     "Post",
+     "Energi",
+     "Fiskerier",
+     "Sivilrett",
+     "Handel",
+     "Forurensning",
+     "Naturvern",
+     "Forskning",
+     "Vegtrafikk",
+     "Forsikring",
+     "Skattefradrag",
+     "Skatter",
+     "Helsevesen",
+     "Kunst",
+     "Landbruksprodukter",
+     "Elektrisitet",
+     "Vassdragsregulering",
+     "Olje og gass",
+     "Avgifter",
+     "Merverdiavgift",
+     "Toll",
+     "Banker",
+     "Havbruk",
+     "Utenrikshandel",
+     "Luftfart",
+     "Næringsliv",
+     "Bergverk",
+     "Jordbruk",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Lotteri og spill",
+     "Sjøfart",
+     "Sikkerhet til sjøs",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Lokalforvaltning",
      "Statsbudsjettet",
-     "Skatter"
+     "Trygder",
+     "Finanser",
+     "Folkehelse",
+     "Arbeidsmiljø",
+     "Rusmidler",
+     "Distriktspolitikk",
+     "Industri"
     ],
     "updated": "2026-10-07",
     "decided": "",
@@ -1255,7 +1328,56 @@
     "ministry": "fin",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Energi",
+     "Sysselsetting",
+     "Sosiale tjenester",
+     "Rettsvesen",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Studiefinansiering",
+     "Statens personalpolitikk",
+     "Forskning",
+     "Vegtrafikk",
+     "Departementer",
+     "Skatteadministrasjon",
+     "Helsevesen",
+     "Elektrisitet",
+     "Olje og gass",
+     "Avgifter",
+     "Merverdiavgift",
+     "Toll",
+     "Priser og konkurranseforhold",
+     "Statslån",
+     "Banker",
+     "Norges bank",
+     "Utenrikshandel",
+     "Jernbaner",
+     "Luftfart",
+     "Næringsliv",
+     "Næringsutvikling",
+     "Statlig eierskap",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Husbanken",
+     "Politiske partier",
+     "Statsforvaltning",
+     "Statseiendommer",
+     "Økonomisk samarbeid",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Lokalforvaltning",
+     "Statsbudsjettet",
+     "Trygder",
+     "Finanser",
+     "Vegvesen",
+     "Skogbruk",
+     "Stortinget",
+     "Rusmidler",
+     "Distriktspolitikk",
+     "Industri",
+     "Statens pensjonsfond"
     ],
     "updated": "2026-10-07",
     "decided": "",
@@ -1276,7 +1398,37 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Sosiale tjenester",
+     "Rettsvesen",
+     "Domstoler",
+     "Sivilrett",
+     "Redningstjeneste",
+     "Kriminalomsorg",
+     "Personvern",
+     "Innvandrere",
+     "Fengsler",
+     "Internasjonalt samarbeid",
+     "Rettferdsvederlag",
+     "Forskning",
+     "Landbruk",
+     "Departementer",
+     "Forsvar",
+     "Helsevesen",
+     "Kommunenes økonomi",
+     "Politi og påtalemyndighet",
+     "Sikkerhet til sjøs",
+     "Statsforvaltning",
+     "Høgskoler",
+     "Grensespørsmål",
+     "Menneskerettigheter",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Internasjonal rett",
+     "Frivillighet",
+     "Fagskoler"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1297,7 +1449,51 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Energi",
+     "Kultur",
+     "Redningstjeneste",
+     "Innvandrere",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Likestilling",
+     "Regjeringen",
+     "Utdanning",
+     "Forskning",
+     "Landbruk",
+     "Funksjonshemmede",
+     "Departementer",
+     "Forsvar",
+     "Forsvarsmateriell",
+     "Atomvåpen",
+     "Utenrikshandel",
+     "Næringsutvikling",
+     "Kulturvern",
+     "Miljøvern",
+     "Politi og påtalemyndighet",
+     "Sikkerhet til sjøs",
+     "Statseiendommer",
+     "Utenrikssaker",
+     "Menneskerettigheter",
+     "Fn",
+     "Fn-styrker",
+     "Europarådet",
+     "Nordisk samarbeid",
+     "Økonomisk samarbeid",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Svalbard",
+     "Nato",
+     "Kommunikasjonsteknologi",
+     "Fredsarbeid",
+     "Samfunnssikkerhet",
+     "Kongen",
+     "Statsbudsjettet",
+     "Folkehelse",
+     "Militært personell",
+     "Internasjonal rett",
+     "Psykisk helse",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1318,7 +1514,59 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Energi",
+     "Sysselsetting",
+     "Fiskerier",
+     "Fangst",
+     "Handel",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Naturvern",
+     "Forskning",
+     "Landbruk",
+     "Departementer",
+     "Kunst",
+     "Landbruksprodukter",
+     "Elektrisitet",
+     "Priser og konkurranseforhold",
+     "Statslån",
+     "Fiskeomsetning",
+     "Havbruk",
+     "Varehandel",
+     "Forbrukersaker",
+     "Utenrikshandel",
+     "Reiselivsnæring",
+     "Næringsliv",
+     "Næringsutvikling",
+     "Bergverk",
+     "Statlig eierskap",
+     "Kulturvern",
+     "Jordbruk",
+     "Husdyr",
+     "Naturskader",
+     "Reindrift",
+     "Veterinærvesen",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Miljøvern",
+     "Kartverk",
+     "Sjøfart",
+     "Sikkerhet til sjøs",
+     "Statsforvaltning",
+     "Statseiendommer",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Folkehelse",
+     "Verftsindustri",
+     "Skogbruk",
+     "Distriktspolitikk",
+     "Industri",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1339,7 +1587,37 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Energi",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Naturvern",
+     "Forskning",
+     "Departementer",
+     "Elektrisitet",
+     "Vassdragsregulering",
+     "Olje og gass",
+     "Utenrikshandel",
+     "Reiselivsnæring",
+     "Næringsutvikling",
+     "Statlig eierskap",
+     "Kulturvern",
+     "Husdyr",
+     "Naturskader",
+     "Reindrift",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Miljøvern",
+     "Kartverk",
+     "Sjøfart",
+     "Statseiendommer",
+     "Fn",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Svalbard",
+     "Statsbudsjettet",
+     "Industri",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1360,7 +1638,15 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Riksrevisjonen",
+     "Forsvar",
+     "Politi og påtalemyndighet",
+     "Sivilombudet",
+     "Menneskerettigheter",
+     "Utviklingssamarbeid",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Stortinget"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1381,7 +1667,39 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Sysselsetting",
+     "Sosiale tjenester",
+     "Personvern",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Fylker",
+     "Boligsaker",
+     "Barnevern",
+     "Forskning",
+     "Omsorgstjenester",
+     "Funksjonshemmede",
+     "Departementer",
+     "Helsevesen",
+     "Helseinstitusjoner",
+     "Sykehus",
+     "Helsepersonell",
+     "Svangerskap",
+     "Sykdommer",
+     "Merverdiavgift",
+     "Statslån",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Husbanken",
+     "Høyere utdanning",
+     "Eu/eøs",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Trygder",
+     "Folkehelse",
+     "Rusmidler",
+     "Psykisk helse",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1402,7 +1720,59 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Arbeidsliv",
+     "Fiskerier",
+     "Kriminalomsorg",
+     "Innvandrere",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Skoler",
+     "Utdanning",
+     "Privatskoler",
+     "Spesialundervisning",
+     "Universiteter",
+     "Studiefinansiering",
+     "Boligsaker",
+     "Samer",
+     "Barnehager",
+     "Forskning",
+     "Landbruk",
+     "Funksjonshemmede",
+     "Departementer",
+     "Landbruksprodukter",
+     "Statslån",
+     "Fiskeomsetning",
+     "Havbruk",
+     "Trossamfunn",
+     "Næringsliv",
+     "Næringsutvikling",
+     "Kulturvern",
+     "Språk",
+     "Ungdommer",
+     "Idrett",
+     "Veterinærvesen",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Husbanken",
+     "Miljøvern",
+     "Statseiendommer",
+     "Videregående skoler",
+     "Høyere utdanning",
+     "Høgskoler",
+     "Menneskerettigheter",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Fredsarbeid",
+     "Grunnskole",
+     "Statsbudsjettet",
+     "Folkehelse",
+     "Skogbruk",
+     "Voksenopplæring",
+     "Frivillighet",
+     "Fagskoler"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1423,7 +1793,39 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Samferdsel",
+     "Post",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Forskning",
+     "Vegtrafikk",
+     "Funksjonshemmede",
+     "Departementer",
+     "Forsvar",
+     "Priser og konkurranseforhold",
+     "Statslån",
+     "Banker",
+     "Jernbaner",
+     "Luftfart",
+     "Ferger",
+     "Reiselivsnæring",
+     "Statlig eierskap",
+     "Kulturvern",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Sjøfart",
+     "Sikkerhet til sjøs",
+     "Havner",
+     "Statsforvaltning",
+     "Eu/eøs",
+     "Polarområder",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Vegvesen",
+     "Distriktspolitikk",
+     "Frivillighet",
+     "Fagskoler"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1444,7 +1846,48 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Den norske kirke",
+     "Kultur",
+     "Sosiale tjenester",
+     "Sivilrett",
+     "Innvandrere",
+     "Internasjonalt samarbeid",
+     "Likestilling",
+     "Samer",
+     "Familie",
+     "Barn",
+     "Barnevern",
+     "Forskning",
+     "Funksjonshemmede",
+     "Departementer",
+     "Svangerskap",
+     "Bibliotek og litteratur",
+     "Kunst",
+     "Kringkasting",
+     "Merverdiavgift",
+     "Priser og konkurranseforhold",
+     "Forbrukersaker",
+     "Trossamfunn",
+     "Næringsutvikling",
+     "Kulturvern",
+     "Massemedier",
+     "Språk",
+     "Ungdommer",
+     "Idrett",
+     "Kommunenes økonomi",
+     "Lotteri og spill",
+     "Statseiendommer",
+     "Menneskerettigheter",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Kommunikasjonsteknologi",
+     "Statsbudsjettet",
+     "Trygder",
+     "Rusmidler",
+     "Voksenopplæring",
+     "Industri",
+     "Psykisk helse",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1465,7 +1908,40 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Arbeidsliv",
+     "Sysselsetting",
+     "Fiskerier",
+     "Sosiale tjenester",
+     "Domstoler",
+     "Innvandrere",
+     "Internasjonalt samarbeid",
+     "Likestilling",
+     "Familie",
+     "Statens personalpolitikk",
+     "Forskning",
+     "Funksjonshemmede",
+     "Forsikring",
+     "Departementer",
+     "Helsepersonell",
+     "Sykdommer",
+     "Olje og gass",
+     "Avgifter",
+     "Statslån",
+     "Arbeidsvilkår",
+     "Lønn og inntekt",
+     "Næringsliv",
+     "Kommunenes økonomi",
+     "Sjøfart",
+     "Menneskerettigheter",
+     "Eu/eøs",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Statsbudsjettet",
+     "Trygder",
+     "Arbeidsmiljø",
+     "Rusmidler",
+     "Psykisk helse",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1486,7 +1962,65 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet"
+     "Samferdsel",
+     "Kultur",
+     "Sysselsetting",
+     "Sosiale tjenester",
+     "Sivilrett",
+     "Personvern",
+     "Innvandrere",
+     "Internasjonalt samarbeid",
+     "Regjeringen",
+     "Valg",
+     "Fylker",
+     "Boligsaker",
+     "Samer",
+     "Barnehager",
+     "Barnevern",
+     "Statens personalpolitikk",
+     "Forskning",
+     "Omsorgstjenester",
+     "Funksjonshemmede",
+     "Departementer",
+     "Helsevesen",
+     "Statslån",
+     "Arbeidsvilkår",
+     "Lønn og inntekt",
+     "Varehandel",
+     "Trossamfunn",
+     "Ferger",
+     "Næringsliv",
+     "Næringsutvikling",
+     "Kulturvern",
+     "Språk",
+     "Naturskader",
+     "Reindrift",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Bygningsvesen",
+     "Husbanken",
+     "Kartverk",
+     "Politiske partier",
+     "Statsforvaltning",
+     "Statseiendommer",
+     "Videregående skoler",
+     "Menneskerettigheter",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Kongen",
+     "Grunnskole",
+     "Lokalforvaltning",
+     "Statsbudsjettet",
+     "Vegvesen",
+     "Rusmidler",
+     "Voksenopplæring",
+     "Distriktspolitikk",
+     "Industri",
+     "Frivillighet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -1507,8 +2041,9 @@
     "ministry": "jd",
     "proposer": "",
     "topics": [
-     "Statsbudsjettet",
-     "Svalbard"
+     "Skatter",
+     "Svalbard",
+     "Statsbudsjettet"
     ],
     "updated": "2026-10-13",
     "decided": "",
@@ -3825,11 +4360,11 @@
     "ministry": "",
     "proposer": "",
     "topics": [],
-    "updated": "2026-05-19",
+    "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
     "nextStep": "Til behandling i komiteen.",
-    "reference": "",
+    "reference": "Innst. 97 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200324"
    },
    {
@@ -4400,11 +4935,11 @@
     "ministry": "",
     "proposer": "",
     "topics": [],
-    "updated": "2026-02-26",
+    "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
     "nextStep": "Til behandling i komiteen.",
-    "reference": "",
+    "reference": "Innst. 107 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=107272"
    },
    {
@@ -5075,11 +5610,11 @@
     "topics": [
      "Stortingsrepresentanter"
     ],
-    "updated": "2026-10-20",
+    "updated": "2026-12-02",
     "decided": "",
     "outcome": "",
     "nextStep": "Til behandling i komiteen.",
-    "reference": "Dokument 8:20 S (2026–2027)",
+    "reference": "Dokument 8:20 S (2026–2027); Innst. 106 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200468"
    },
    {
@@ -5174,7 +5709,7 @@
     "fullTitle": "Petroleumsskattelovgivningen – teknisk revisjon",
     "session": "2026-2027",
     "status": "til_behandling",
-    "type": "alminneligsak",
+    "type": "budsjett",
     "docGroup": "proposisjon",
     "committee": "Finanskomiteen",
     "ministry": "",
@@ -7008,6 +7543,63 @@
     "nextStep": "Til behandling i komiteen.",
     "reference": "Prop. 31 LS (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200563"
+   },
+   {
+    "id": "200564",
+    "title": "Sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "FrP (Bård Hoksrud, Erlend Wiborg, Frank Edvard Sve, Ingunn Skogmo-Nordvang, Liv Gustavsen, May Helen Hetland Ervik)",
+    "topics": [],
+    "updated": "2026-12-02",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:66 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564"
+   },
+   {
+    "id": "200565",
+    "title": "Oppnevning av vikar for Sivilombudet",
+    "fullTitle": "Oppnevning av vikar for Sivilombudet",
+    "session": "2026-2027",
+    "status": "til_behandling",
+    "type": "alminneligsak",
+    "docGroup": "innstillingssaker",
+    "committee": "Stortingets presidentskap",
+    "ministry": "",
+    "proposer": "",
+    "topics": [],
+    "updated": "2026-12-02",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Til behandling i komiteen.",
+    "reference": "Innst. 104 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200565"
+   },
+   {
+    "id": "200566",
+    "title": "Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
+    "fullTitle": "Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
+    "session": "2026-2027",
+    "status": "til_behandling",
+    "type": "alminneligsak",
+    "docGroup": "innstillingssaker",
+    "committee": "Stortingets presidentskap",
+    "ministry": "",
+    "proposer": "",
+    "topics": [],
+    "updated": "2026-12-02",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Til behandling i komiteen.",
+    "reference": "Innst. 105 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200566"
    }
   ]
  },
@@ -7727,6 +8319,113 @@
   ]
  },
  "nytt": [
+  {
+   "d": "2026-12-02",
+   "t": "ny",
+   "id": "200564",
+   "title": "Sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "ny",
+   "id": "200565",
+   "title": "Oppnevning av vikar for Sivilombudet",
+   "status": "til_behandling",
+   "committee": "Stortingets presidentskap",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200565"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "ny",
+   "id": "200566",
+   "title": "Oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
+   "status": "til_behandling",
+   "committee": "Stortingets presidentskap",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200566"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "dfd",
+   "title": "Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor",
+   "url": "https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "ed",
+   "title": "Nye krav til måling og avregning av naturgass",
+   "url": "https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "79 millioner kroner til forskning for et mer datadrevet forsvar",
+   "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "kdd",
+   "title": "Godkjenner boliger i Sarpsborg",
+   "url": "https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Statsråden møtte studenter fra hele landet",
+   "url": "https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar",
+   "url": "https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027",
+   "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "sd",
+   "title": "Vil styrke jernbanesikkerheten",
+   "url": "https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Norge gir 1,4 milliarder kroner i humanitær støtte til Ukraina",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-14-milliarder-kroner-i-humanitar-stotte-til-ukraina/id3195580/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Nye handelsmoglegheiter i Brasil",
+   "url": "https://www.regjeringen.no/no/aktuelt/nye-handelsmoglegheiter-i-brasil/id3195506/"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Utviklingsminister Aukrust besøkjer Jordan",
+   "url": "https://www.regjeringen.no/no/aktuelt/utviklingsminister-aukrust-besokjer-jordan/id3195406/"
+  },
   {
    "d": "2026-12-01",
    "t": "status",
@@ -12821,142 +13520,15 @@
    "ministry": "ud",
    "title": "Norge gir 750 millioner kroner til gjenoppbygging og tjenester til befolkningen i Ukraina",
    "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-750-millioner-kroner-til-gjenoppbygging-og-tjenester-til-befolkningen-i-ukraina/id3177355/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Norge bidrar til livsviktig hjelp i glemte kriser",
-   "url": "https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-livsviktig-hjelp-i-glemte-kriser/id3177589/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Nytt syriafond for gjenoppbygging: – Tar eierskap til egen fremtid, sier Aukrust",
-   "url": "https://www.regjeringen.no/no/aktuelt/nytt-syriafond-for-gjenoppbygging-tar-eierskap-til-egen-fremtid-sier-aukrust/id3177362/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "ny",
-   "id": "200463",
-   "title": "Redegjørelse av utviklingsministeren om nordisk samarbeid",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "ud",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200463"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "ny",
-   "id": "200464",
-   "title": "Redegjørelse av kultur- og likestillingsministeren om mediepolitikk og ytringsfrihet",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "kud",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200464"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "ny",
-   "id": "200465",
-   "title": "Styrke den finansielle robustheten til Statens pensjonsfond utland, gjennom å vurdere økt diversifisering og alternative reserveaktiva",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200465"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Vurderer å forlenge nettselskapenes mulighet til å begrense størrelsen på energileddet",
-   "url": "https://www.regjeringen.no/no/aktuelt/a-forlenge-nettselskapenes-mulighet-til-a-begrense-storrelsen-pa-energileddet/id3177363/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "hod",
-   "title": "Regjeringen inngår ny kostholdsavtale med matbransjen",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-inngar-ny-kostholdsavtale-med-matbransjen/id3177342/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "kd",
-   "title": "Kraftig nedgang i fravær etter nye fraværsregler i videregående",
-   "url": "https://www.regjeringen.no/no/aktuelt/kraftig-nedgang-i-fravar-etter-nye-fravarsregler-i-videregaende/id3177304/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "lmd",
-   "title": "Fylkesnytt frå Møre og Romsdal 2/2026",
-   "url": "https://www.regjeringen.no/no/aktuelt/fylkesnytt-fra-more-og-romsdal-22026/id3176769/"
-  },
-  {
-   "d": "2026-10-14",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Norge og Verdensbanken styrker arbeidet mot korrupsjon",
-   "url": "https://www.regjeringen.no/no/aktuelt/norge-og-verdensbanken-styrker-arbeidet-mot-korrupsjon/id3177348/"
-  },
-  {
-   "d": "2026-10-13",
-   "t": "status",
-   "id": "200452",
-   "title": "Skatter og avgifter 2027 – lovsaker",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Finanskomiteen",
-   "ministry": "fin",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200452"
-  },
-  {
-   "d": "2026-10-13",
-   "t": "status",
-   "id": "200450",
-   "title": "Skatter og avgifter 2027",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Finanskomiteen",
-   "ministry": "fin",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200450"
-  },
-  {
-   "d": "2026-10-13",
-   "t": "status",
-   "id": "200448",
-   "title": "Anmodnings- og utredningsvedtak 2025–2026",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "smk",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200448"
-  },
-  {
-   "d": "2026-10-13",
-   "t": "status",
-   "id": "200429",
-   "title": "Forby jakt på ekorn",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Energi- og miljøkomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200429"
   }
  ],
  "status": {
-  "ranAt": "2026-12-01T22:45:17.646Z",
+  "ranAt": "2026-12-03T03:55:24.532Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 33
+  "newEvents": 15
  },
  "tema": {
   "tema": [
