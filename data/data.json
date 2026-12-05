@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "gov": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -34,19 +34,19 @@
     ],
     "news": [
      {
-      "title": "Statsministerens program veke 49",
-      "date": "2026-11-28",
-      "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-49/id3195233/"
+      "title": "Statsministerens program veke 50",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-50/id3195945/"
      },
      {
-      "title": "Presseinvitasjon: Regjeringen inviterer ildsjeler fra hele landet til mottakelse",
-      "date": "2026-11-27",
-      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-regjeringen-inviterer-ildsjeler-fra-hele-landet-til-mottakelse/id3195029/"
+      "title": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/"
      },
      {
-      "title": "Statsministerens program veke 48",
-      "date": "2026-11-20",
-      "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-48/id3194212/"
+      "title": "Endringar blant statssekretærane",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane18/id3195789/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/smk/id875/",
@@ -129,6 +129,11 @@
     ],
     "news": [
      {
+      "title": "Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/"
+     },
+     {
       "title": "Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/"
@@ -137,11 +142,6 @@
       "title": "Oppfølgingsmøte med hestenæringen",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/oppfolgingsmote-med-hestenaringen/id3195212/"
-     },
-     {
-      "title": "No får du snart melding om at du kan sjekke medlemskap i trus- og livssynssamfunn",
-      "date": "2026-11-25",
-      "url": "https://www.regjeringen.no/no/aktuelt/no-far-du-snart-melding-om-at-du-kan-sjekke-medlemskap-i-trus-og-livssynssamfunn/id3194906/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/bfd/id298/",
@@ -225,19 +225,19 @@
     ],
     "news": [
      {
-      "title": "Nye krav til måling og avregning av naturgass",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/"
+      "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 50",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-50/id3195947/"
      },
      {
-      "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 49",
-      "date": "2026-11-27",
-      "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-49/id3195204/"
+      "title": "Lik pris på konsesjonskraft for alle vasskraftkommunar",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/lik-pris-pa-konsesjonskraft-for-alle-vasskraftkommunar/id3195810/"
      },
      {
-      "title": "Viktig gjennomslag for norsk vannkraft",
-      "date": "2026-11-26",
-      "url": "https://www.regjeringen.no/no/aktuelt/viktig-gjennomslag-for-norsk-vannkraft/id3195036/"
+      "title": "Ny strategi peker ut retningen for energiforskningen mot 2050",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-peker-ut-retningen-for-energiforskningen-mot-2050/id3195806/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ed/id750/",
@@ -321,19 +321,19 @@
     ],
     "news": [
      {
-      "title": "Norge og Storbritannia utvider forsvarssamarbeidet",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/"
+      "title": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/"
      },
      {
-      "title": "79 millioner kroner til forskning for et mer datadrevet forsvar",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
+      "title": "Eivind Vad Petersson utnevnt til ny statssekretær i Forsvarsdepartementet",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/eivind-vad-petersson-utnevnt-til-ny-statssekretar-i-forsvarsdepartementet/id3195795/"
      },
      {
-      "title": "Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/"
+      "title": "Samlet i Oslo til toppmøte om sikkerheten i verdensrommet",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fd/id380/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Norge takker FNs torturkomite for konstruktiv dialog",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
+     },
+     {
       "title": "Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/"
@@ -377,11 +382,6 @@
       "title": "Fornøyde pasienter etterspør økt tilgjengelighet",
       "date": "2026-11-30",
       "url": "https://www.regjeringen.no/no/aktuelt/fornoyde-pasienter-etterspor-okt-tilgjengelighet/id3195280/"
-     },
-     {
-      "title": "Presseinvitasjon: Innspillsmøte om helsereformen i Kristiansand",
-      "date": "2026-11-24",
-      "url": "https://www.regjeringen.no/no/aktuelt/innspillsmote-om-helsereformen-i-kristiansand/id3194595/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -417,6 +417,11 @@
     ],
     "news": [
      {
+      "title": "Norge takker FNs torturkomite for konstruktiv dialog",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
+     },
+     {
       "title": "Norge vil ha strengere visumregler for russiske borgere",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/norge-vil-ha-strengere-visumregler-for-russiske-borgere/id3195694/"
@@ -425,11 +430,6 @@
       "title": "Ny rapport om Norges implementering av Istanbulkonvensjonen",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-rapport-om-norges-implementering-av-istanbulkonvensjonen/id3195670/"
-     },
-     {
-      "title": "Regjeringen vil øke erstatningen ved yrkesskader",
-      "date": "2026-11-27",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-oke-erstatningen-ved-yrkesskader/id3195106/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/jd/id463/",
@@ -465,19 +465,19 @@
     ],
     "news": [
      {
+      "title": "Internasjonal skipsfart: Viktige framsteg for ny klimaavtale",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/"
+     },
+     {
+      "title": "Vernar 16 skogområde i Trøndelag og Nordland",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/"
+     },
+     {
       "title": "Senere oppstart av lisensfelling av ulv",
       "date": "2026-11-30",
       "url": "https://www.regjeringen.no/no/aktuelt/senere-oppstart-av-lisensfelling-av-ulv/id3195326/"
-     },
-     {
-      "title": "Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/"
-     },
-     {
-      "title": "FNs klimaforhandlinger avsluttet på overtid: – Vi hadde ønsket større fremskritt",
-      "date": "2026-11-22",
-      "url": "https://www.regjeringen.no/no/aktuelt/cop31-avsluttet2/id3194337/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kld/id668/",
@@ -513,6 +513,11 @@
     ],
     "news": [
      {
+      "title": "Nå går startskuddet for Statens arkitekturpris 2027",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/"
+     },
+     {
       "title": "Godkjenner boliger i Sarpsborg",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/"
@@ -521,11 +526,6 @@
       "title": "Husbanken lanserer rettleiar om bustadsosialt arbeid",
       "date": "2026-11-30",
       "url": "https://www.regjeringen.no/no/aktuelt/husbanken-lanserer-rettleiar-om-bustadsosialt-arbeid/id3195157/"
-     },
-     {
-      "title": "Foreslår nye verktøy for å regulere korttidsutleie",
-      "date": "2026-11-25",
-      "url": "https://www.regjeringen.no/no/aktuelt/foreslar-nye-verktoy-for-a-regulere-korttidsutleie/id3194812/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kdd/id504/",
@@ -562,6 +562,11 @@
     ],
     "news": [
      {
+      "title": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/"
+     },
+     {
       "title": "Ein strategi som er lettare å lese",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/"
@@ -570,11 +575,6 @@
       "title": "Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/"
-     },
-     {
-      "title": "Presseinvitasjon: Feiring av FN-dagen for personar med funksjonsnedsetting",
-      "date": "2026-12-01",
-      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-feiring-av-fn-dagen-for-personar-med-funksjonsnedsetting/id3195333/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kud/id545/",
@@ -615,6 +615,11 @@
     ],
     "news": [
      {
+      "title": "Rammeplanen for ingeniørutdanningen beholdes",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/"
+     },
+     {
       "title": "Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/"
@@ -623,11 +628,6 @@
       "title": "Statsråden møtte studenter fra hele landet",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/"
-     },
-     {
-      "title": "79 millioner kroner til forskning for et mer datadrevet forsvar",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kd/id586/",
@@ -716,6 +716,11 @@
     ],
     "news": [
      {
+      "title": "Kommunene kan innføre cruiseavgift",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/"
+     },
+     {
       "title": "Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/"
@@ -724,11 +729,6 @@
       "title": "Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/"
-     },
-     {
-      "title": "Regjeringen vil doble drivstofflagrene",
-      "date": "2026-12-01",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-doble-drivstofflagrene/id3195432/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -764,19 +764,19 @@
     ],
     "news": [
      {
+      "title": "Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/"
+     },
+     {
+      "title": "Krever strakstiltak for togmangelen",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/krever-strakstiltak-for-togmangelen/id3195821/"
+     },
+     {
       "title": "Høring: Togskinnene skal brukes bedre",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/horing-togskinnene-skal-brukes-bedre/id3195685/"
-     },
-     {
-      "title": "Vil styrke jernbanesikkerheten",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/"
-     },
-     {
-      "title": "Mo i Rana: Regjeringa vil gjere nye Mo i Rana lufthamn mindre sårbar for satellittforstyrringar",
-      "date": "2026-11-20",
-      "url": "https://www.regjeringen.no/no/aktuelt/mo-i-rana-regjeringa-vil-gjere-nye-mo-i-rana-lufthamn-mindre-sarbar-for-satellittforstyrringar/id3194161/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/sd/id791/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
-      "title": "Nye ambassadørar frå Ecuador, Bhutan, Namibia og Mauritius",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/nye-ambassadorar-fra-ecuador-bhutan-namibia-og-mauritius/id3195722/"
+      "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 50",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-50/id3195892/"
      },
      {
-      "title": "Norsk garanti skal utløse investeringer i fornybar energi",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/norsk-garanti-skal-utlose-investeringer-i-fornybar-energi/id3195690/"
+      "title": "Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/"
      },
      {
-      "title": "Vinterstøtte til vanskeligstilte i Moldova",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/vinterstotte-til-vanskeligstilte-i-moldova/id3195672/"
+      "title": "Milla Skaug Ødegaard utnevnt til ny statssekretær i Utenriksdepartementet",
+      "date": "2026-12-04",
+      "url": "https://www.regjeringen.no/no/aktuelt/milla-skaug-odegaard-utnevnt-til-ny-statssekretar-i-utenriksdepartementet/id3195781/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -2594,7 +2594,8 @@
     "topics": [
      "Innvandrere",
      "Familie",
-     "Barn"
+     "Barn",
+     "Menneskerettigheter"
     ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
@@ -2616,7 +2617,8 @@
     "proposer": "",
     "topics": [
      "Næringsliv",
-     "Eu/eøs"
+     "Eu/eøs",
+     "Finanser"
     ],
     "updated": "2026-11-17",
     "decided": "2026-12-03",
@@ -2638,7 +2640,8 @@
     "proposer": "",
     "topics": [
      "Priser og konkurranseforhold",
-     "Varehandel"
+     "Varehandel",
+     "Forbrukersaker"
     ],
     "updated": "2026-12-01",
     "decided": "",
@@ -2659,10 +2662,8 @@
     "ministry": "ud",
     "proposer": "",
     "topics": [
-     "Internasjonalt samarbeid",
      "Forsvar",
      "Forsvarsmateriell",
-     "Atomvåpen",
      "Utenrikshandel"
     ],
     "updated": "2026-12-01",
@@ -2684,8 +2685,9 @@
     "ministry": "",
     "proposer": "H (Aleksander Stokkebø, Amalie Gunnufsen, Haagen Poppe, Kari Sofie Bjørnsen, Mahmoud Farahmand)",
     "topics": [
-     "Strøm",
-     "Forbruker"
+     "Elektrisitet",
+     "Priser og konkurranseforhold",
+     "Forbrukersaker"
     ],
     "updated": "2026-09-30",
     "decided": "",
@@ -2706,8 +2708,9 @@
     "ministry": "",
     "proposer": "H (Aleksander Stokkebø, Bård Ludvig Thorheim, Kari Sofie Bjørnsen, Mahmoud Farahmand, Mudassar Kapur, Tage Pettersen)",
     "topics": [
-     "Datasentre",
-     "Næringsliv"
+     "Elektrisitet",
+     "Næringsutvikling",
+     "Kommunikasjonsteknologi"
     ],
     "updated": "2026-12-03",
     "decided": "",
@@ -2729,7 +2732,7 @@
     "proposer": "H (Aleksander Stokkebø, Erlend Larsen, Erna Solberg, Kari Sofie Bjørnsen, Margret Hagerup, Mahmoud Farahmand)",
     "topics": [
      "Energi",
-     "Solkraft"
+     "Elektrisitet"
     ],
     "updated": "2026-09-30",
     "decided": "",
@@ -2750,8 +2753,9 @@
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Ingrid Fiskaa, Kathy Lie, Marthe Hammer)",
     "topics": [
-     "Helse",
-     "Digitalisering"
+     "Personvern",
+     "Helsevesen",
+     "Kommunikasjonsteknologi"
     ],
     "updated": "2026-12-01",
     "decided": "",
@@ -2772,7 +2776,9 @@
     "ministry": "",
     "proposer": "V (Abid Raja, Guri Melby, Grunde Almeland)",
     "topics": [
-     "Ekteskap"
+     "Regjeringen",
+     "Stortingsrepresentanter",
+     "Familie"
     ],
     "updated": "2026-12-01",
     "decided": "",
@@ -2793,8 +2799,9 @@
     "ministry": "",
     "proposer": "Riksrevisjonen",
     "topics": [
-     "Kontroll",
-     "Digitalisering"
+     "Riksrevisjonen",
+     "Departementer",
+     "Kommunikasjonsteknologi"
     ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
@@ -2815,8 +2822,10 @@
     "ministry": "",
     "proposer": "Riksrevisjonen",
     "topics": [
-     "Kontroll",
-     "Jernbane"
+     "Riksrevisjonen",
+     "Priser og konkurranseforhold",
+     "Jernbaner",
+     "Statlig eierskap"
     ],
     "updated": "2026-11-24",
     "decided": "",
@@ -3234,7 +3243,10 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "FrP (Bengt Rune Strifeldt m.fl., 9 representanter)",
-    "topics": [],
+    "topics": [
+     "Vegtrafikk",
+     "Avgifter"
+    ],
     "updated": "2026-09-30",
     "decided": "",
     "outcome": "",
@@ -3253,7 +3265,10 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "FrP (Bengt Rune Strifeldt m.fl., 10 representanter)",
-    "topics": [],
+    "topics": [
+     "Vegtrafikk",
+     "Avgifter"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 68 for, 32 mot.",
@@ -3272,7 +3287,9 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "FrP (Bård Hoksrud m.fl., 7 representanter)",
-    "topics": [],
+    "topics": [
+     "Vegtrafikk"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Ikke vedtatt: 44 for, 56 mot.",
@@ -3291,7 +3308,12 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "KrF (Hans Edvard Askjer, Jorunn Gleditsch Lossius, Joel Ystebø, Jørgen H. Kristiansen)",
-    "topics": [],
+    "topics": [
+     "Arbeidsvilkår",
+     "Videregående skoler",
+     "Grunnskole",
+     "Lokalforvaltning"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 51 for, 49 mot.",
@@ -3310,7 +3332,11 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "FrP (Liv Gustavsen, Morgan Langfeldt, Silje Hjemdal)",
-    "topics": [],
+    "topics": [
+     "Idrett",
+     "Lotteri og spill",
+     "Frivillighet"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3329,7 +3355,10 @@
     "committee": "Utdannings- og forskningskomiteen",
     "ministry": "",
     "proposer": "FrP (Joakim Myklebost Tangen, Lill Harriet Sandaune, Line Marlene Haugen, Simen Velle)",
-    "topics": [],
+    "topics": [
+     "Barnehager",
+     "Lokalforvaltning"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-26",
     "outcome": "Enstemmig vedtatt.",
@@ -3348,7 +3377,9 @@
     "committee": "Utdannings- og forskningskomiteen",
     "ministry": "",
     "proposer": "V (Abid Raja, Grunde Almeland, Guri Melby)",
-    "topics": [],
+    "topics": [
+     "Grunnskole"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-26",
     "outcome": "Vedtatt: 58 for, 36 mot.",
@@ -3367,7 +3398,11 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "MDG (Frøya Skjold Sjursæther, Marius Langballe Dalin, Oda Indgaard, Siren Julianne Jensen)",
-    "topics": [],
+    "topics": [
+     "Barn",
+     "Vegtrafikk",
+     "Vegvesen"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Ikke vedtatt: 14 for, 86 mot.",
@@ -3386,7 +3421,9 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "MDG (Julie E. Stuestøl, Margit Bye, Marius Langballe Dalin)",
-    "topics": [],
+    "topics": [
+     "Psykisk helse"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3427,7 +3464,12 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Næringsliv",
+     "Eu/eøs",
+     "Finanser",
+     "Aksjer"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3446,7 +3488,12 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Næringsliv",
+     "Eu/eøs",
+     "Finanser",
+     "Aksjer"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3465,7 +3512,12 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Næringsliv",
+     "Miljøvern",
+     "Eu/eøs",
+     "Finanser"
+    ],
     "updated": "2026-11-30",
     "decided": "",
     "outcome": "",
@@ -3484,7 +3536,13 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Næringsliv",
+     "Miljøvern",
+     "Eu/eøs",
+     "Finanser",
+     "Aksjer"
+    ],
     "updated": "2026-11-30",
     "decided": "",
     "outcome": "",
@@ -3503,7 +3561,11 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Eu/eøs",
+     "Finanser",
+     "Aksjer"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3522,7 +3584,11 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Eu/eøs",
+     "Kommunikasjonsteknologi",
+     "Finanser"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -3541,7 +3607,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Eu/eøs"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -3560,7 +3629,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Eu/eøs"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -3579,7 +3651,10 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Eu/eøs",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -3598,7 +3673,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Sykdommer",
+     "Folkehelse"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -3617,7 +3695,10 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Amalie Gunnufsen, Margret Hagerup, Mudassar Kapur, Nina Dons-Hansen)",
-    "topics": [],
+    "topics": [
+     "Statsforvaltning",
+     "Lokalforvaltning"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 80 for, 19 mot.",
@@ -3636,7 +3717,9 @@
     "committee": "Utdannings- og forskningskomiteen",
     "ministry": "",
     "proposer": "FrP (Joakim Myklebost Tangen, Lill Harriet Sandaune, Line Marlene Haugen, Simen Velle)",
-    "topics": [],
+    "topics": [
+     "Grunnskole"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-26",
     "outcome": "Enstemmig vedtatt.",
@@ -3655,7 +3738,11 @@
     "committee": "Arbeids- og sosialkomiteen",
     "ministry": "",
     "proposer": "FrP (Alf Erik Andersen, Bjørnar Laabak, Julia Brännström Nordtug, Sebastian Saltrø Ytrevik)",
-    "topics": [],
+    "topics": [
+     "Trygder",
+     "Rusmidler",
+     "Psykisk helse"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-19",
     "outcome": "Vedtatt: 55 for, 46 mot.",
@@ -3674,7 +3761,13 @@
     "committee": "Arbeids- og sosialkomiteen",
     "ministry": "",
     "proposer": "V (Ane Breivik, Grunde Almeland, Guri Melby)",
-    "topics": [],
+    "topics": [
+     "Arbeidsliv",
+     "Sysselsetting",
+     "Ungdommer",
+     "Høyere utdanning",
+     "Arbeidsmiljø"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-19",
     "outcome": "Vedtatt: 97 for, 2 mot.",
@@ -3693,7 +3786,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "V (Ane Breivik, Grunde Almeland, Guri Melby)",
-    "topics": [],
+    "topics": [
+     "Helseinstitusjoner",
+     "Svangerskap"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -3712,7 +3808,10 @@
     "committee": "Arbeids- og sosialkomiteen",
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Mirell Høyer-Berntsen, Marian Hussein, Sunniva Holmås Eidsvoll)",
-    "topics": [],
+    "topics": [
+     "Lønn og inntekt",
+     "Trygder"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-19",
     "outcome": "Vedtatt: 69 for, 32 mot.",
@@ -3731,7 +3830,12 @@
     "committee": "Stortingets presidentskap",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Regjeringen",
+     "Eu/eøs",
+     "Stortinget",
+     "Stortingets forretningsorden"
+    ],
     "updated": "2026-06-19",
     "decided": "",
     "outcome": "",
@@ -3750,7 +3854,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Skoler",
+     "Grunnskole"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -3902,7 +4010,9 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "Sp (Bengt Fasteraune, Geir Inge Lien)",
-    "topics": [],
+    "topics": [
+     "Jernbaner"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Ikke vedtatt: 38 for, 62 mot.",
@@ -3921,7 +4031,9 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "Sp (Bengt Fasteraune, Geir Inge Lien, Ole Herman Sveian)",
-    "topics": [],
+    "topics": [
+     "Jernbaner"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Ikke vedtatt: 38 for, 62 mot.",
@@ -3940,7 +4052,9 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "FrP (Bengt Rune Strifeldt, Bjørn Larsen, Dagfinn Henrik Olsen, Helge André Njåstad)",
-    "topics": [],
+    "topics": [
+     "Havbruk"
+    ],
     "updated": "2026-06-15",
     "decided": "",
     "outcome": "",
@@ -3960,11 +4074,10 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Sysselsetting",
+     "Utdanning",
      "Omsorgstjenester",
      "Helsevesen",
-     "Helsepersonell",
-     "Høyere utdanning"
+     "Helsepersonell"
     ],
     "updated": "2026-12-03",
     "decided": "",
@@ -3986,6 +4099,7 @@
     "proposer": "",
     "topics": [
      "Den norske kirke",
+     "Personvern",
      "Trossamfunn"
     ],
     "updated": "2026-12-01",
@@ -4007,6 +4121,7 @@
     "ministry": "",
     "proposer": "",
     "topics": [
+     "Banker",
      "Finanser",
      "Aksjer"
     ],
@@ -4050,7 +4165,9 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "R (Marie Sneve Martinussen, Mímir Kristjánsson, Remi Sølvberg)",
-    "topics": [],
+    "topics": [
+     "Jernbaner"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Ikke vedtatt: 38 for, 62 mot.",
@@ -4069,7 +4186,10 @@
     "committee": "Energi- og miljøkomiteen",
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Andreas Sjalg Unneland, Kathy Lie, Lars Haltbrekken, Mirell Høyer-Berntsen, Sunniva Holmås Eidsvoll)",
-    "topics": [],
+    "topics": [
+     "Sosiale tjenester",
+     "Elektrisitet"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 69 for, 31 mot.",
@@ -4088,7 +4208,9 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "V (Grunde Almeland, Guri Melby)",
-    "topics": [],
+    "topics": [
+     "Folkehelse"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 54 for, 44 mot.",
@@ -4107,7 +4229,13 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Departementer",
+     "Statsforvaltning",
+     "Kommunikasjonsteknologi",
+     "Lokalforvaltning"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Enstemmig vedtatt.",
@@ -4126,7 +4254,9 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Enstemmig vedtatt.",
@@ -4145,7 +4275,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Omsorgstjenester",
+     "Kommuner",
+     "Helsevesen"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-01",
     "outcome": "Enstemmig vedtatt.",
@@ -4164,7 +4299,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Kathy Lie, Mirell Høyer-Berntsen)",
-    "topics": [],
+    "topics": [
+     "Omsorgstjenester",
+     "Funksjonshemmede"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 52 for, 48 mot.",
@@ -4183,7 +4321,9 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "SV (Ingrid Fiskaa, Mirell Høyer-Berntsen, Sunniva Holmås Eidsvoll)",
-    "topics": [],
+    "topics": [
+     "Lotteri og spill"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 85 for, 15 mot.",
@@ -4202,7 +4342,11 @@
     "committee": "Energi- og miljøkomiteen",
     "ministry": "",
     "proposer": "Sp (Bent-Joacim Bentzen, Ole Herman Sveian, Trygve Slagsvold Vedum)",
-    "topics": [],
+    "topics": [
+     "Energi",
+     "Elektrisitet",
+     "Olje og gass"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-03",
     "outcome": "Ikke vedtatt: 36 for, 64 mot.",
@@ -4222,10 +4366,12 @@
     "ministry": "",
     "proposer": "",
     "topics": [
-     "Helsevesen",
+     "Strafferett",
+     "Forurensning",
      "Avgifter",
      "Eu/eøs",
-     "Folkehelse"
+     "Folkehelse",
+     "Rusmidler"
     ],
     "updated": "2026-11-03",
     "decided": "2026-11-17",
@@ -4245,7 +4391,10 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Kathy Lie, Mirell Høyer-Berntsen, Marian Hussein)",
-    "topics": [],
+    "topics": [
+     "Barn",
+     "Menneskerettigheter"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 85 for, 15 mot.",
@@ -4264,7 +4413,11 @@
     "committee": "Utenriks- og forsvarskomiteen",
     "ministry": "",
     "proposer": "SV (Ingrid Fiskaa, Marthe Hammer, Marian Hussein)",
-    "topics": [],
+    "topics": [
+     "Utenrikshandel",
+     "Utenrikssaker",
+     "Internasjonal rett"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-26",
     "outcome": "Vedtatt: 82 for, 17 mot.",
@@ -4283,7 +4436,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "KrF (Ida Lindtveit Røse, Jorunn Gleditsch Lossius, Joel Ystebø)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Svangerskap"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-17",
     "outcome": "Vedtatt: 94 for, 5 mot.",
@@ -4302,7 +4458,10 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "FrP (Bjørn Larsen, Erlend Wiborg, Hans Andreas Limi, Helge André Njåstad, Rune Midtun)",
-    "topics": [],
+    "topics": [
+     "Boligsaker",
+     "Bygningsvesen"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Vedtatt: 52 for, 49 mot.",
@@ -4321,7 +4480,11 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "Sp (Bjørn Arild Gram, Erling Sande, Geir Pollestad)",
-    "topics": [],
+    "topics": [
+     "Forskning",
+     "Skattefradrag",
+     "Næringsutvikling"
+    ],
     "updated": "2026-05-19",
     "decided": "",
     "outcome": "",
@@ -4340,7 +4503,11 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "Sp (Geir Pollestad, Trygve Slagsvold Vedum)",
-    "topics": [],
+    "topics": [
+     "Landbruk",
+     "Jordbruk",
+     "Reindrift"
+    ],
     "updated": "2026-05-19",
     "decided": "",
     "outcome": "",
@@ -4351,7 +4518,7 @@
    {
     "id": "200324",
     "title": "Myndighetenes håndtering av Utvik Seniors forliset",
-    "fullTitle": "Myndighetenes håndtering av Utvik Seniors forliset",
+    "fullTitle": "Sak om at Riksrevisjonen undersøker og vurderer myndighetenes håndtering av Utvik Seniors forlis 17. februar 1978",
     "session": "2026-2027",
     "status": "til_behandling",
     "type": "alminneligsak",
@@ -4359,7 +4526,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Fiskerier",
+     "Sikkerhet til sjøs",
+     "Statsforvaltning"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -4378,7 +4549,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Statsforvaltning",
+     "Utenrikssaker",
+     "Utviklingssamarbeid"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4397,7 +4573,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Utenrikssaker",
+     "Utviklingssamarbeid"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4416,7 +4596,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Departementer",
+     "Forsvarsmateriell",
+     "Utenrikssaker"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4435,7 +4620,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Riksrevisjonen",
+     "Departementer",
+     "Forsvarsmateriell",
+     "Utenrikssaker"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4454,7 +4644,10 @@
     "committee": "Arbeids- og sosialkomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Amalie Gunnufsen, Henrik Asheim, Mahmoud Farahmand)",
-    "topics": [],
+    "topics": [
+     "Lønn og inntekt",
+     "Trygder"
+    ],
     "updated": "2026-10-20",
     "decided": "2026-11-19",
     "outcome": "Vedtatt: 81 for, 20 mot.",
@@ -4473,7 +4666,11 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "H (Mahmoud Farahmand, Mari Holm Lønseth, Tone Wilhelmsen Trøen)",
-    "topics": [],
+    "topics": [
+     "Strafferett",
+     "Barn",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 58 for, 42 mot.",
@@ -4492,7 +4689,11 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "SV (Anne Lise Gjerstad Fredlund, Ingrid Fiskaa, Mirell Høyer-Berntsen, Sunniva Holmås Eidsvoll)",
-    "topics": [],
+    "topics": [
+     "Barn",
+     "Ungdommer",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 52 for, 48 mot.",
@@ -4530,7 +4731,17 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Forurensning",
+     "Naturvern",
+     "Riksrevisjonen",
+     "Kommuner",
+     "Miljøvern",
+     "Traktater",
+     "Fn",
+     "Lokalforvaltning",
+     "Skogbruk"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4549,7 +4760,9 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "FrP (Liv Gustavsen, Morgan Langfeldt, Silje Hjemdal, Simen Velle)",
-    "topics": [],
+    "topics": [
+     "Likestilling"
+    ],
     "updated": "2026-11-17",
     "decided": "2026-12-03",
     "outcome": "Vedtatt: 51 for, 49 mot.",
@@ -4568,7 +4781,10 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "FrP (Bjørn Larsen, Erlend Wiborg, Helge André Njåstad, Kristian August Eilertsen, Rune Midtun)",
-    "topics": [],
+    "topics": [
+     "Innvandrere",
+     "Språk"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-10",
     "outcome": "Ikke vedtatt: 29 for, 69 mot.",
@@ -4587,7 +4803,11 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "SV (Kirsti Bergstø, Marthe Hammer)",
-    "topics": [],
+    "topics": [
+     "Likestilling",
+     "Skatter",
+     "Lønn og inntekt"
+    ],
     "updated": "2026-04-23",
     "decided": "",
     "outcome": "",
@@ -4606,7 +4826,9 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "FrP (Anette Carnarius Elseth, Finn Krokeide, Jon Engen-Helgheim, Stian Storbukås)",
-    "topics": [],
+    "topics": [
+     "Politi og påtalemyndighet"
+    ],
     "updated": "2026-11-24",
     "decided": "2026-12-01",
     "outcome": "Vedtatt: 57 for, 41 mot.",
@@ -4625,7 +4847,9 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "FrP (Bjørn Larsen, Erlend Wiborg, Helge André Njåstad, Rune Midtun)",
-    "topics": [],
+    "topics": [
+     "Innvandrere"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-10",
     "outcome": "Ikke vedtatt: 29 for, 71 mot.",
@@ -4644,7 +4868,9 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "Sp (Erling Sande, Kjersti Toppe, Ole Herman Sveian)",
-    "topics": [],
+    "topics": [
+     "Kultur"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-12",
     "outcome": "Ikke vedtatt: 6 for, 90 mot.",
@@ -4663,7 +4889,10 @@
     "committee": "Utenriks- og forsvarskomiteen",
     "ministry": "",
     "proposer": "KrF (Hans Edvard Askjer, Jonas Andersen Sayed, Jørgen H. Kristiansen)",
-    "topics": [],
+    "topics": [
+     "Forsvar",
+     "Samfunnssikkerhet"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4682,7 +4911,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Forsvar",
+     "Forsvarsmateriell"
+    ],
     "updated": "2026-04-15",
     "decided": "",
     "outcome": "",
@@ -4701,7 +4933,9 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Forsvarsmateriell"
+    ],
     "updated": "2026-04-15",
     "decided": "",
     "outcome": "",
@@ -4721,9 +4955,9 @@
     "ministry": "",
     "proposer": "",
     "topics": [
+     "Forurensning",
      "Kommuner",
-     "Avgifter",
-     "Miljøvern",
+     "Kommunenes økonomi",
      "Lokalforvaltning"
     ],
     "updated": "2026-11-24",
@@ -4744,7 +4978,11 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "SV (Ingrid Fiskaa, Mirell Høyer-Berntsen)",
-    "topics": [],
+    "topics": [
+     "Kultur",
+     "Kunst",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4763,7 +5001,11 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "V (Grunde Almeland, Guri Melby)",
-    "topics": [],
+    "topics": [
+     "Omsorgstjenester",
+     "Helsevesen",
+     "Sykdommer"
+    ],
     "updated": "2026-11-03",
     "decided": "2026-11-17",
     "outcome": "Enstemmig vedtatt.",
@@ -4782,7 +5024,13 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Kultur",
+     "Kunst",
+     "Kringkasting",
+     "Eu/eøs",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4801,7 +5049,13 @@
     "committee": "Familie- og kulturkomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Kultur",
+     "Kunst",
+     "Massemedier",
+     "Eu/eøs",
+     "Kommunikasjonsteknologi"
+    ],
     "updated": "2026-11-10",
     "decided": "2026-11-24",
     "outcome": "Enstemmig vedtatt.",
@@ -4820,7 +5074,11 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "Sp (Erling Sande, Kjersti Toppe)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Helsepersonell",
+     "Høyere utdanning"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -4839,7 +5097,11 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "Sp (Kjersti Toppe, Ole Herman Sveian)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Helsepersonell",
+     "Høyere utdanning"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -4858,7 +5120,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "FrP (Anne Grethe Hauan, Julia Brännström Nordtug, Kristian August Eilertsen, Stig Atle Abrahamsen)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Helsepersonell"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -4877,7 +5142,11 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "KrF (Hans Edvard Askjer, Ida Lindtveit Røse, Jonas Andersen Sayed)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Helseinstitusjoner",
+     "Helsepersonell"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -4896,7 +5165,10 @@
     "committee": "Stortingets presidentskap",
     "ministry": "",
     "proposer": "MDG (Ingrid Liland, Julie E. Stuestøl)",
-    "topics": [],
+    "topics": [
+     "Stortingsrepresentanter",
+     "Stortinget"
+    ],
     "updated": "2026-03-12",
     "decided": "",
     "outcome": "",
@@ -4915,7 +5187,9 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Fangst"
+    ],
     "updated": "2026-03-12",
     "decided": "",
     "outcome": "",
@@ -4934,7 +5208,9 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Stortinget"
+    ],
     "updated": "2026-12-01",
     "decided": "",
     "outcome": "",
@@ -4953,7 +5229,9 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -4972,7 +5250,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "V (Abid Raja, Alfred Jens Bjørlo, Ane Breivik, Grunde Almeland, Guri Melby, Ingvild Wetrhus Thorsvik)",
-    "topics": [],
+    "topics": [
+     "Svangerskap",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -4991,7 +5272,13 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "H (Michael Tetzschner)",
-    "topics": [],
+    "topics": [
+     "Rettsvesen",
+     "Domstoler",
+     "Skatter",
+     "Merverdiavgift",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5010,7 +5297,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "H og FrP (Michael Tetzschner, Morten Wold)",
-    "topics": [],
+    "topics": [
+     "Statsforvaltning",
+     "Lokalforvaltning",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5029,7 +5320,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, KrF, MDG, H, Ap, Sp, R og V (Ingrid Fiskaa m.fl., 8 representanter)",
-    "topics": [],
+    "topics": [
+     "Språk",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5048,7 +5342,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV (Grete Wold, Kathy Lie)",
-    "topics": [],
+    "topics": [
+     "Forskning",
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5067,7 +5365,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Sp (Nils T. Bjørke, Per Martin Sandtrøen, Per Olaf Lundteigen, Sigbjørn Gjelsvik)",
-    "topics": [],
+    "topics": [
+     "Norges bank",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5086,7 +5387,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, Sp og Ap (Audun Lysbakken, Kathrine Kleveland, Kirsti Leirtrø, Marit Knutsdatter Strand, Marit Arnstad, Nils T. Bjørke)",
-    "topics": [],
+    "topics": [
+     "Landbruk",
+     "Jordbruk",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5105,7 +5410,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "PF (Irene Ojala)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Svangerskap",
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5124,7 +5434,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, Ap, FrP, Sp og H (Ingrid Fiskaa, Kari Henriksen, Masud Gharahkhani, Morten Wold, Nils T. Bjørke, Svein Harberg)",
-    "topics": [],
+    "topics": [
+     "Språk",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5143,7 +5456,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "R (Marie Sneve Martinussen, Seher Aydar)",
-    "topics": [],
+    "topics": [
+     "Valg",
+     "Statsforfatning",
+     "Stortinget",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5162,7 +5480,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap (Frode Jacobsen)",
-    "topics": [],
+    "topics": [
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5181,7 +5502,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap, V og MDG (Frode Jacobsen, Grunde Almeland, Rasmus Hansson)",
-    "topics": [],
+    "topics": [
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5200,7 +5524,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap og Sp (Bjørnar Skjæran, Frode Jacobsen, Geir Adelsten Iversen, Nils T. Bjørke)",
-    "topics": [],
+    "topics": [
+     "Fiskerier",
+     "Fangst",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5219,7 +5547,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, Ap og V (Audun Lysbakken, Frode Jacobsen, Grunde Almeland)",
-    "topics": [],
+    "topics": [
+     "Politi og påtalemyndighet",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5238,7 +5569,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap (Frode Jacobsen, Kari Henriksen, Kirsti Leirtrø, Linda Monsen Merkesdal, Mani Hussaini)",
-    "topics": [],
+    "topics": [
+     "Naturvern",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5257,7 +5591,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, KrF, MDG og R (Birgit Oline Kjerstad, Dag-Inge Ulstein, Lan Marie Nguyen Berg, Marian Hussein, Tobias Drevland Lund, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Innvandrere",
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5276,7 +5614,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "MDG (Lan Marie Nguyen Berg, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Naturvern",
+     "Forskning",
+     "Husdyr",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5295,7 +5638,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV og MDG (Lars Haltbrekken, Lan Marie Nguyen Berg, Rasmus Hansson, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Naturvern",
+     "Stortinget",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5314,7 +5661,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "FrP (Bård Hoksrud, Erlend Wiborg, Hans Andreas Limi, Helge André Njåstad)",
-    "topics": [],
+    "topics": [
+     "Skatter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5333,7 +5683,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "FrP (Carl I. Hagen)",
-    "topics": [],
+    "topics": [
+     "Valg",
+     "Politiske partier",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5352,7 +5706,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV (Birgit Oline Kjerstad, Grete Wold, Kirsti Bergstø)",
-    "topics": [],
+    "topics": [
+     "Boligsaker",
+     "Menneskerettigheter",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5371,7 +5729,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV, Ap og MDG (Lars Haltbrekken, Linda Monsen Merkesdal, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Naturvern",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5390,7 +5751,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap (Anette Trettebergstuen, Frode Jacobsen, Ingvild Kjerkol, Kamzy Gunaratnam, Kari Henriksen, Kirsti Leirtrø)",
-    "topics": [],
+    "topics": [
+     "Svangerskap",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5409,7 +5773,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "R (Bjørnar Moxnes, Marie Sneve Martinussen, Seher Aydar)",
-    "topics": [],
+    "topics": [
+     "Statsforfatning",
+     "Stortinget",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5428,7 +5796,11 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV (Audun Lysbakken, Kari Elisabeth Kaski)",
-    "topics": [],
+    "topics": [
+     "Valg",
+     "Ungdommer",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5447,7 +5819,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "Ap og H (Frode Jacobsen, Peter Frølich)",
-    "topics": [],
+    "topics": [
+     "Politi og påtalemyndighet",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5466,7 +5841,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV (Audun Lysbakken, Kari Elisabeth Kaski, Marian Hussein, Torgeir Knag Fylkesnes)",
-    "topics": [],
+    "topics": [
+     "Valg",
+     "Statsforfatning",
+     "Stortinget",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5485,7 +5865,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV (Mona Fagerås, Torgeir Knag Fylkesnes)",
-    "topics": [],
+    "topics": [
+     "Sysselsetting",
+     "Fiskerier",
+     "Fangst",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5504,7 +5889,12 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "SV og H (Audun Lysbakken, Peter Frølich)",
-    "topics": [],
+    "topics": [
+     "Domstoler",
+     "Regjeringen",
+     "Språk",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -5523,7 +5913,10 @@
     "committee": "Kontroll- og konstitusjonskomiteen",
     "ministry": "",
     "proposer": "FrP (Carl I. Hagen)",
-    "topics": [],
+    "topics": [
+     "Domstoler",
+     "Grunnloven"
+    ],
     "updated": "2025-10-21",
     "decided": "",
     "outcome": "",
@@ -6156,11 +6549,11 @@
     "ministry": "",
     "proposer": "MDG, Sp, KrF, SV og R (Frøya Skjold Sjursæther, Geir Pollestad, Hans Edvard Askjer, Lars Haltbrekken, Marie Sneve Martinussen)",
     "topics": [],
-    "updated": "2026-11-03",
+    "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
     "nextStep": "Til behandling i komiteen.",
-    "reference": "Dokument 8:34 LS (2026–2027)",
+    "reference": "Dokument 8:34 LS (2026–2027); Innst. 99 L (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200494"
    },
    {
@@ -7474,7 +7867,7 @@
     "fullTitle": "Ny saldering av statsbudsjettet 2026",
     "session": "2026-2027",
     "status": "til_behandling",
-    "type": "alminneligsak",
+    "type": "budsjett",
     "docGroup": "proposisjon",
     "committee": "Finanskomiteen",
     "ministry": "",
@@ -7623,7 +8016,7 @@
    {
     "id": "200568",
     "title": "Trygge barneboliger",
-    "fullTitle": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om  trygge barneboliger",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger",
     "session": "2026-2027",
     "status": "mottatt",
     "type": "alminneligsak",
@@ -7638,6 +8031,44 @@
     "nextStep": "Venter på å bli referert og sendt til komité.",
     "reference": "Dokument 8:68 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568"
+   },
+   {
+    "id": "200570",
+    "title": "Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)",
+    "fullTitle": "Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "lovsak",
+    "docGroup": "proposisjon",
+    "committee": "",
+    "ministry": "",
+    "proposer": "",
+    "topics": [],
+    "updated": "2026-12-04",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Prop. 33 L (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200570"
+   },
+   {
+    "id": "200569",
+    "title": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
+    "fullTitle": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "lovsak",
+    "docGroup": "proposisjon",
+    "committee": "",
+    "ministry": "",
+    "proposer": "",
+    "topics": [],
+    "updated": "2026-12-04",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Prop. 30 L (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569"
    }
   ]
  },
@@ -8357,6 +8788,173 @@
   ]
  },
  "nytt": [
+  {
+   "d": "2026-12-04",
+   "t": "ny",
+   "id": "200570",
+   "title": "Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200570"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "ny",
+   "id": "200569",
+   "title": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "smk",
+   "title": "Statsministerens program veke 50",
+   "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-50/id3195945/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "smk",
+   "title": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
+   "url": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "smk",
+   "title": "Endringar blant statssekretærane",
+   "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane18/id3195789/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "bfd",
+   "title": "Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon",
+   "url": "https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ed",
+   "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 50",
+   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-50/id3195947/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ed",
+   "title": "Lik pris på konsesjonskraft for alle vasskraftkommunar",
+   "url": "https://www.regjeringen.no/no/aktuelt/lik-pris-pa-konsesjonskraft-for-alle-vasskraftkommunar/id3195810/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ed",
+   "title": "Ny strategi peker ut retningen for energiforskningen mot 2050",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-peker-ut-retningen-for-energiforskningen-mot-2050/id3195806/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "Eivind Vad Petersson utnevnt til ny statssekretær i Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/eivind-vad-petersson-utnevnt-til-ny-statssekretar-i-forsvarsdepartementet/id3195795/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "Samlet i Oslo til toppmøte om sikkerheten i verdensrommet",
+   "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "Norge takker FNs torturkomite for konstruktiv dialog",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "kld",
+   "title": "Internasjonal skipsfart: Viktige framsteg for ny klimaavtale",
+   "url": "https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "kld",
+   "title": "Vernar 16 skogområde i Trøndelag og Nordland",
+   "url": "https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "kdd",
+   "title": "Nå går startskuddet for Statens arkitekturpris 2027",
+   "url": "https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Rammeplanen for ingeniørutdanningen beholdes",
+   "url": "https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Kommunene kan innføre cruiseavgift",
+   "url": "https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "sd",
+   "title": "Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet",
+   "url": "https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "sd",
+   "title": "Krever strakstiltak for togmangelen",
+   "url": "https://www.regjeringen.no/no/aktuelt/krever-strakstiltak-for-togmangelen/id3195821/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 50",
+   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-50/id3195892/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?",
+   "url": "https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Milla Skaug Ødegaard utnevnt til ny statssekretær i Utenriksdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/milla-skaug-odegaard-utnevnt-til-ny-statssekretar-i-utenriksdepartementet/id3195781/"
+  },
   {
    "d": "2026-12-03",
    "t": "status",
@@ -13412,190 +14010,15 @@
    "ministry": "hod",
    "title": "Presseinvitasjon: Helse- og omsorgsminister Jan Christian Vestre til Stavanger 21. oktober",
    "url": "https://www.regjeringen.no/no/aktuelt/helse-og-omsorgsminister-jan-christian-vestre-til-stavanger-21.-oktober/id3179140/"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "nyhet",
-   "ministry": "lmd",
-   "title": "Første møte i dialogforum for næringsmiddelindustrien",
-   "url": "https://www.regjeringen.no/no/aktuelt/forste-mote-i-dialogforum-for-naringsmiddelindustrien/id3179075/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Innspelsmøte om forslag til endringar i prisreguleringa av fjernvarme",
-   "url": "https://www.regjeringen.no/no/aktuelt/innspelsmote-om-forslag-til-endringar-i-prisreguleringa-av-fjernvarme/id3179050/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "hod",
-   "title": "Presseinvitasjon: Helse- og omsorgsministeren besøker Bergen 20. oktober",
-   "url": "https://www.regjeringen.no/no/aktuelt/helse-og-omsorgsministeren-besoker-bergen-20.-oktober/id3179052/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "jd",
-   "title": "Søkerrekord i 2026: Over 1700 vil bli fengselsbetjent",
-   "url": "https://www.regjeringen.no/no/aktuelt/sokerrekord-i-2026-over-1700-vil-bli-fengselsbetjent/id3178999/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "kdd",
-   "title": "Ta del i markeringen av samisk språkuke 2026!",
-   "url": "https://www.regjeringen.no/no/aktuelt/ta-del-i-markeringen-av-samisk-sprakuke-2026/id3179047/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Ny rapport: Lønnsomt å styre strømbruken i store bygninger",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-rapport-lonnsomt-a-styre-strombruken-i-store-bygninger/id3178851/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "hod",
-   "title": "Tannhelsereform på høring: En fornyet og forsterket tannhelsetjeneste",
-   "url": "https://www.regjeringen.no/no/aktuelt/en-fornyet-og-forsterket-tannhelsetjeneste/id3178972/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "bfd",
-   "title": "Målrettar aldersgrensa mot skadelege plattformer",
-   "url": "https://www.regjeringen.no/no/aktuelt/malrettar-aldersgrensa-mot-skadelege-plattformer/id3178283/"
-  },
-  {
-   "d": "2026-10-19",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 43",
-   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-43/id3178460/"
-  },
-  {
-   "d": "2026-10-18",
-   "t": "nyhet",
-   "ministry": "nfd",
-   "title": "Kenya og Nigeria vil samarbeide med Norge om fiskerikriminalitet",
-   "url": "https://www.regjeringen.no/no/aktuelt/kenya-og-nigeria-vil-samarbeide-med-norge-om-fiskerikriminalitet/id3178455/"
-  },
-  {
-   "d": "2026-10-18",
-   "t": "nyhet",
-   "ministry": "jd",
-   "title": "Regjeringen utarbeider ny nasjonal strategi mot voldelig ekstremisme og terror",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-innspill-pa-ny-nasjonal-strategi-mot-voldelig-ekstremisme-og-terror/id3178432/"
-  },
-  {
-   "d": "2026-10-18",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Undertegnet frihandelsavtale med Vietnam – åpner nye muligheter for norske bedrifter",
-   "url": "https://www.regjeringen.no/no/aktuelt/undertegnet-frihandelsavtale-med-vietnam-apner-nye-muligheter-for-norske-bedrifter/id3178346/"
-  },
-  {
-   "d": "2026-10-17",
-   "t": "ny",
-   "id": "200475",
-   "title": "Redegjørelse av utenriksministeren om viktige EU- og EØS-saker i 2026",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "ud",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200475"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "vedtak",
-   "id": "200471",
-   "title": "Innstilling fra valgkomiteen om valg av medlemmer og varamedlemmer til Nordisk råd",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Valgkomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200471"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "fin",
-   "title": "Forslag om pliktig tilslutning til godkjent klagenemd i finanssektoren på høring",
-   "url": "https://www.regjeringen.no/no/aktuelt/forslag-om-pliktig-tilslutning-til-godkjent-klagenemd-i-finanssektoren-pa-horing/id3178402/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "ny",
-   "id": "200472",
-   "title": "Prop. 3 LS  (2026–2027) (S-delen)",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200472"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "ny",
-   "id": "200473",
-   "title": "Prop. 3 LS  (2026–2027) (L-delen)",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200473"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Statsministerens program veke 43",
-   "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-43/id3178385/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "dfd",
-   "title": "Klagenemnda for elektronisk kommunikasjon er utnemnt",
-   "url": "https://www.regjeringen.no/no/aktuelt/klagenemnda-for-elektronisk-kommunikasjon-er-utnemnt/id3178124/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 43",
-   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-43/id3178421/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "fin",
-   "title": "Høyring: Utkast til teknisk revisjon av forskriftene til petroleumsskattelova",
-   "url": "https://www.regjeringen.no/no/aktuelt/utkast-til-teknisk-revisjon-av-forskriftene-til-petroleumsskattelova/id3177715/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "fin",
-   "title": "Teknisk revisjon av petroleumsskattelovgjevinga",
-   "url": "https://www.regjeringen.no/no/aktuelt/teknisk-revisjon-av-petroleumsskattelovgjevinga/id3177364/"
-  },
-  {
-   "d": "2026-10-16",
-   "t": "nyhet",
-   "ministry": "hod",
-   "title": "Rapport om samiske spesialisthelsetjenester overlevert regjeringen",
-   "url": "https://www.regjeringen.no/no/aktuelt/rapport-om-samiske-spesialisthelsetjenester-overlevert-regjeringen/id3178276/"
   }
  ],
  "status": {
-  "ranAt": "2026-12-04T05:18:05.610Z",
+  "ranAt": "2026-12-05T13:26:50.260Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 32
+  "newEvents": 25
  },
  "tema": {
   "tema": [
