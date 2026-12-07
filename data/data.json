@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "gov": {
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-07",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -177,6 +177,11 @@
     ],
     "news": [
      {
+      "title": "Regjeringa og KS vil ruste leiarar for digital omstilling",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-og-ks-vil-ruste-leiarar-for-digital-omstilling/id3196000/"
+     },
+     {
       "title": "Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/"
@@ -185,11 +190,6 @@
       "title": "Noreg og Sverige inngår felles avtale om skybaserte tryggingstenester",
       "date": "2026-11-27",
       "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-sverige-inngar-felles-avtale-om-skybaserte-tryggingstenester/id3195221/"
-     },
-     {
-      "title": "Staten satser på KI-opplæring",
-      "date": "2026-11-25",
-      "url": "https://www.regjeringen.no/no/aktuelt/staten-satser-pa-ki-opplaring/id3194807/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/dfd/id810/",
@@ -273,6 +273,11 @@
     ],
     "news": [
      {
+      "title": "Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/"
+     },
+     {
       "title": "Gulv for risikovekting av bolig- og næringseiendomslån i IRB-bankene videreføres",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/gulv-for-risikovekting-av-bolig-og-naringseiendomslan-i-irb-bankene-viderefores/id3195693/"
@@ -281,11 +286,6 @@
       "title": "Finanstilsynet skal utrede nye regler om betalingstjenester",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/finanstilsynet-skal-utrede-nye-regler-om-betalingstjenester/id3195675/"
-     },
-     {
-      "title": "Slår fast at norsk økonomi har et godt utgangspunkt",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/slar-fast-at-norsk-okonomi-har-et-godt-utgangspunkt/id3195665/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fin/id216/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "BPA-ekspertutvalget overleverer sin rapport",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/"
+     },
+     {
       "title": "Norge takker FNs torturkomite for konstruktiv dialog",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
@@ -377,11 +382,6 @@
       "title": "Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/"
-     },
-     {
-      "title": "Fornøyde pasienter etterspør økt tilgjengelighet",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/fornoyde-pasienter-etterspor-okt-tilgjengelighet/id3195280/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -615,6 +615,11 @@
     ],
     "news": [
      {
+      "title": "Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/"
+     },
+     {
       "title": "Rammeplanen for ingeniørutdanningen beholdes",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/"
@@ -623,11 +628,6 @@
       "title": "Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/"
-     },
-     {
-      "title": "Statsråden møtte studenter fra hele landet",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kd/id586/",
@@ -716,19 +716,19 @@
     ],
     "news": [
      {
+      "title": "Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/"
+     },
+     {
+      "title": "Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/"
+     },
+     {
       "title": "Kommunene kan innføre cruiseavgift",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/"
-     },
-     {
-      "title": "Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/"
-     },
-     {
-      "title": "Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027",
-      "date": "2026-12-02",
-      "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
+      "title": "Utenriksdepartementet endrer reiseadvarselen for Malaysia",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-endrer-reiseadvarselen-for-malaysia/id3196159/"
+     },
+     {
+      "title": "Utenriksdepartementet fjerner reiseadvarselen for Cuba",
+      "date": "2026-12-07",
+      "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/"
+     },
+     {
       "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 50",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-50/id3195892/"
-     },
-     {
-      "title": "Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/"
-     },
-     {
-      "title": "Milla Skaug Ødegaard utnevnt til ny statssekretær i Utenriksdepartementet",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/milla-skaug-odegaard-utnevnt-til-ny-statssekretar-i-utenriksdepartementet/id3195781/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-07",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -7353,7 +7353,26 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Den norske kirke",
+     "Sosiale tjenester",
+     "Innvandrere",
+     "Internasjonalt samarbeid",
+     "Samer",
+     "Familie",
+     "Barn",
+     "Barnevern",
+     "Forskning",
+     "Departementer",
+     "Svangerskap",
+     "Forbrukersaker",
+     "Kulturvern",
+     "Ungdommer",
+     "Kommunenes økonomi",
+     "Utviklingssamarbeid",
+     "Trygder",
+     "Psykisk helse"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -7549,7 +7568,26 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Samferdsel",
+     "Redningstjeneste",
+     "Internasjonalt samarbeid",
+     "Regjeringen",
+     "Statens personalpolitikk",
+     "Forskning",
+     "Forsikring",
+     "Departementer",
+     "Statslån",
+     "Arbeidsvilkår",
+     "Næringsliv",
+     "Statsforvaltning",
+     "Statseiendommer",
+     "Eu/eøs",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Kongen"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -7587,7 +7625,21 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Energi",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Forskning",
+     "Departementer",
+     "Elektrisitet",
+     "Olje og gass",
+     "Priser og konkurranseforhold",
+     "Arbeidsvilkår",
+     "Forbrukersaker",
+     "Naturskader",
+     "Kommunenes økonomi",
+     "Industri"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -7663,7 +7715,29 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Kultur",
+     "Innvandrere",
+     "Internasjonalt samarbeid",
+     "Likestilling",
+     "Regjeringen",
+     "Utdanning",
+     "Forskning",
+     "Landbruk",
+     "Departementer",
+     "Næringsutvikling",
+     "Miljøvern",
+     "Utenrikssaker",
+     "Menneskerettigheter",
+     "Fn",
+     "Fn-styrker",
+     "Økonomisk samarbeid",
+     "Eu/eøs",
+     "Utviklingssamarbeid",
+     "Polarområder",
+     "Fredsarbeid",
+     "Kongen"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -8069,6 +8143,25 @@
     "nextStep": "Venter på å bli referert og sendt til komité.",
     "reference": "Prop. 30 L (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569"
+   },
+   {
+    "id": "200573",
+    "title": "Redde Amandaprisen",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Mímir Kristjánsson og Remi Sølvberg om å redde Amandaprisen",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "R (Mímir Kristjánsson, Remi Sølvberg)",
+    "topics": [],
+    "updated": "2026-12-07",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:69 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573"
    }
   ]
  },
@@ -8788,6 +8881,58 @@
   ]
  },
  "nytt": [
+  {
+   "d": "2026-12-07",
+   "t": "ny",
+   "id": "200573",
+   "title": "Redde Amandaprisen",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "dfd",
+   "title": "Regjeringa og KS vil ruste leiarar for digital omstilling",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-og-ks-vil-ruste-leiarar-for-digital-omstilling/id3196000/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "fin",
+   "title": "Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter",
+   "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "BPA-ekspertutvalget overleverer sin rapport",
+   "url": "https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?",
+   "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Utenriksdepartementet endrer reiseadvarselen for Malaysia",
+   "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-endrer-reiseadvarselen-for-malaysia/id3196159/"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Utenriksdepartementet fjerner reiseadvarselen for Cuba",
+   "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/"
+  },
   {
    "d": "2026-12-04",
    "t": "ny",
@@ -13952,73 +14097,15 @@
    "ministry": "ud",
    "title": "Gjennomføring av EUs 21. sanksjonspakke i norsk rett",
    "url": "https://www.regjeringen.no/no/aktuelt/gjennomforing-av-eus-21.-sanksjonspakke-i-norsk-rett/id3179837/"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "ny",
-   "id": "200476",
-   "title": "Organisasjonsfrihet og arbeiderrettigheter på statsstøttede private skoler",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200476"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "ny",
-   "id": "200477",
-   "title": "Gjennomgå og modernisere norsk alkoholpolitikk",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200477"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "ny",
-   "id": "200474",
-   "title": "Riksrevisjonens undersøkelse av myndighetenes arbeid med energieffektivisering",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200474"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Witkoff og Kushner deltar på samtaler i Oslo",
-   "url": "https://www.regjeringen.no/no/aktuelt/witkoff-og-kushner-deltar-pa-samtaler-i-oslo/id3179077/"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Ukrainas president Zelenskyj besøker Norge",
-   "url": "https://www.regjeringen.no/no/aktuelt/ukrainas-president-zelenskyj/id3178996/"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "nyhet",
-   "ministry": "fd",
-   "title": "Regjeringen foreslår fireårig militær ingeniørutdanning og mer fleksible ingeniørstudier",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-firearig-militar-ingeniorutdanning-og-mer-fleksible-ingeniorstudier/id3179024/"
-  },
-  {
-   "d": "2026-10-20",
-   "t": "nyhet",
-   "ministry": "hod",
-   "title": "Presseinvitasjon: Helse- og omsorgsminister Jan Christian Vestre til Stavanger 21. oktober",
-   "url": "https://www.regjeringen.no/no/aktuelt/helse-og-omsorgsminister-jan-christian-vestre-til-stavanger-21.-oktober/id3179140/"
   }
  ],
  "status": {
-  "ranAt": "2026-12-06T13:38:06.199Z",
+  "ranAt": "2026-12-07T15:33:58.160Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 0
+  "newEvents": 9
  },
  "tema": {
   "tema": [
