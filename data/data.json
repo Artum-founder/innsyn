@@ -6783,7 +6783,11 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "H (Anne Kristine Linnestad, Erlend Larsen, Kari Sofie Bjørnsen, Mudassar Kapur, Tage Pettersen, Trond Helleland)",
-    "topics": [],
+    "topics": [
+     "Forurensning",
+     "Avgifter",
+     "Kommunenes økonomi"
+    ],
     "updated": "2026-11-12",
     "decided": "",
     "outcome": "",
@@ -6802,7 +6806,11 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "FrP (Bjørn-Kristian Svendsrud m.fl., 7 representanter)",
-    "topics": [],
+    "topics": [
+     "Forurensning",
+     "Avgifter",
+     "Kommunenes økonomi"
+    ],
     "updated": "2026-11-12",
     "decided": "",
     "outcome": "",
@@ -6859,7 +6867,11 @@
     "committee": "Energi- og miljøkomiteen",
     "ministry": "",
     "proposer": "Sp (Geir Inge Lien, Geir Pollestad, Maren Grøthe)",
-    "topics": [],
+    "topics": [
+     "Elektrisitet",
+     "Priser og konkurranseforhold",
+     "Næringsliv"
+    ],
     "updated": "2026-11-12",
     "decided": "",
     "outcome": "",
@@ -6916,7 +6928,10 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "MDG (Siren Julianne Jensen, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Bergverk",
+     "Samfunnssikkerhet"
+    ],
     "updated": "2026-11-12",
     "decided": "",
     "outcome": "",
@@ -6935,7 +6950,10 @@
     "committee": "Kommunal- og forvaltningskomiteen",
     "ministry": "",
     "proposer": "FrP (Hilde Grande, Hans Andreas Limi, Martin Virkesdal Jonsterhaug, Tom Staahle)",
-    "topics": [],
+    "topics": [
+     "Statsforvaltning",
+     "Statsbudsjettet"
+    ],
     "updated": "2026-11-17",
     "decided": "",
     "outcome": "",
@@ -6954,7 +6972,10 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "MDG (Frøya Skjold Sjursæther, Ingrid Liland, Lars Lønberg Henriksen, Marius Langballe Dalin, Une Bastholm)",
-    "topics": [],
+    "topics": [
+     "Sysselsetting",
+     "Statsforvaltning"
+    ],
     "updated": "2026-11-17",
     "decided": "",
     "outcome": "",
@@ -6973,7 +6994,12 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "FrP (Anette Carnarius Elseth, Erlend Wiborg, Finn Krokeide, Jon Engen-Helgheim, Stian Storbukås)",
-    "topics": [],
+    "topics": [
+     "Strafferett",
+     "Kriminalomsorg",
+     "Ungdommer",
+     "Politi og påtalemyndighet"
+    ],
     "updated": "2026-11-17",
     "decided": "",
     "outcome": "",
@@ -7106,7 +7132,10 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "H (Erlend Svardal Bøe, Mahmoud Farahmand, Mudassar Kapur, Nikolai Astrup, Tage Pettersen)",
-    "topics": [],
+    "topics": [
+     "Boligsaker",
+     "Merverdiavgift"
+    ],
     "updated": "2026-11-19",
     "decided": "",
     "outcome": "",
@@ -7125,7 +7154,12 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "H (Anne Kristine Linnestad, Erlend Larsen, Mahmoud Farahmand, Mudassar Kapur, Trond Helleland)",
-    "topics": [],
+    "topics": [
+     "Forsvar",
+     "Luftfart",
+     "Politi og påtalemyndighet",
+     "Samfunnssikkerhet"
+    ],
     "updated": "2026-11-19",
     "decided": "",
     "outcome": "",
@@ -7144,7 +7178,10 @@
     "committee": "Næringskomiteen",
     "ministry": "",
     "proposer": "H (Anita Sollie, Erlend Larsen, Nikolai Astrup)",
-    "topics": [],
+    "topics": [
+     "Statsforvaltning",
+     "Lokalforvaltning"
+    ],
     "updated": "2026-11-19",
     "decided": "",
     "outcome": "",
@@ -7163,7 +7200,10 @@
     "committee": "Utenriks- og forsvarskomiteen",
     "ministry": "",
     "proposer": "KrF (Ida Lindtveit Røse, Jorunn Gleditsch Lossius, Joel Ystebø, Jonas Andersen Sayed)",
-    "topics": [],
+    "topics": [
+     "Forsvar",
+     "Samfunnssikkerhet"
+    ],
     "updated": "2026-11-19",
     "decided": "",
     "outcome": "",
@@ -7632,7 +7672,9 @@
      "Forskning",
      "Departementer",
      "Elektrisitet",
+     "Vassdragsregulering",
      "Olje og gass",
+     "Avgifter",
      "Priser og konkurranseforhold",
      "Arbeidsvilkår",
      "Forbrukersaker",
@@ -14100,12 +14142,12 @@
   }
  ],
  "status": {
-  "ranAt": "2026-12-07T15:33:58.160Z",
+  "ranAt": "2026-12-07T17:35:10.292Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 9
+  "newEvents": 0
  },
  "tema": {
   "tema": [
@@ -14608,7 +14650,7 @@
    }
   },
   "tall": {
-   "ranAt": "2026-11-30T17:26:22.591Z",
+   "ranAt": "2026-12-07T17:33:08.447Z",
    "stats": [
     {
      "id": "kpi",
@@ -15967,13 +16009,15 @@
     },
     "smiso": {
      "id": "smiso",
-     "ok": false,
-     "url": null,
+     "ok": true,
+     "url": "https://smiso.no/",
      "tried": [
       {
        "url": "https://smiso.no/",
-       "status": 503,
-       "found": []
+       "status": 200,
+       "found": [
+        "800 57 000"
+       ]
       }
      ]
     },
@@ -16013,8 +16057,8 @@
     },
     "fristbrudd": {
      "id": "fristbrudd",
-     "ok": true,
-     "url": "https://www.helfo.no/fristbrudd",
+     "ok": false,
+     "url": null,
      "tried": [
       {
        "url": "https://www.helsenorge.no/rettigheter/fristbrudd/",
@@ -16028,9 +16072,8 @@
       },
       {
        "url": "https://www.helfo.no/fristbrudd",
-       "status": 200,
+       "status": 404,
        "found": [
-        "fristbrudd",
         "helfo"
        ]
       }
