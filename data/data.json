@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "gov": {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-10",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -34,6 +34,11 @@
     ],
     "news": [
      {
+      "title": "Halvårleg oppsummerande pressekonferanse",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/halvarleg-oppsummerande-pressekonferanse/id3196649/"
+     },
+     {
       "title": "Pressekonferanse med statsministeren og fredsprisvinnaren",
       "date": "2026-12-08",
       "url": "https://www.regjeringen.no/no/aktuelt/pressekonferanse-med-statsministeren-og-fredsprisvinnaren/id3195364/"
@@ -42,11 +47,6 @@
       "title": "Statsministerens program veke 50",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/statsministerens-program-veke-50/id3195945/"
-     },
-     {
-      "title": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/smk/id875/",
@@ -177,6 +177,11 @@
     ],
     "news": [
      {
+      "title": "Regjeringa ber kommunane styrkje den digitale tryggleiken no",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-ber-kommunane-styrkje-den-digitale-tryggleiken-no/id3196657/"
+     },
+     {
       "title": "Regjeringa og KS vil ruste leiarar for digital omstilling",
       "date": "2026-12-07",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-og-ks-vil-ruste-leiarar-for-digital-omstilling/id3196000/"
@@ -185,11 +190,6 @@
       "title": "Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor",
       "date": "2026-12-02",
       "url": "https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/"
-     },
-     {
-      "title": "Noreg og Sverige inngår felles avtale om skybaserte tryggingstenester",
-      "date": "2026-11-27",
-      "url": "https://www.regjeringen.no/no/aktuelt/noreg-og-sverige-inngar-felles-avtale-om-skybaserte-tryggingstenester/id3195221/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/dfd/id810/",
@@ -273,6 +273,11 @@
     ],
     "news": [
      {
+      "title": "Ny vurdering av finansieringsordning for krisehåndtering av forsikringsforetak",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-vurdering-av-finansieringsordning-for-krisehandtering-av-forsikringsforetak/id3196637/"
+     },
+     {
       "title": "Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter",
       "date": "2026-12-07",
       "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/"
@@ -281,11 +286,6 @@
       "title": "Gulv for risikovekting av bolig- og næringseiendomslån i IRB-bankene videreføres",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/gulv-for-risikovekting-av-bolig-og-naringseiendomslan-i-irb-bankene-viderefores/id3195693/"
-     },
-     {
-      "title": "Finanstilsynet skal utrede nye regler om betalingstjenester",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/finanstilsynet-skal-utrede-nye-regler-om-betalingstjenester/id3195675/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fin/id216/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Ny rapport fra Teknisk beregningsutvalg for spesialisthelsetjenestens økonomi",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-rapport-fra-teknisk-beregningsutvalg-for-spesialisthelsetjenestens-okonomi/id3196762/"
+     },
+     {
       "title": "Ber om forslag til kandidater til Bioteknologiråd",
       "date": "2026-12-09",
       "url": "https://www.regjeringen.no/no/aktuelt/ber-om-forslag-til-kandidater-til-bioteknologirad/id3196475/"
@@ -377,11 +382,6 @@
       "title": "BPA-ekspertutvalget overleverer sin rapport",
       "date": "2026-12-07",
       "url": "https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/"
-     },
-     {
-      "title": "Norge takker FNs torturkomite for konstruktiv dialog",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -417,19 +417,19 @@
     ],
     "news": [
      {
+      "title": "Det nye Ø-krimsenteret åpner 1. januar: – Økonomisk kriminalitet truer tilliten til samfunnet vårt",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/det-nye-o-krimsenteret-apner-1.-januar-okonomisk-kriminalitet-truer-tilliten-til-samfunnet-vart/id3196556/"
+     },
+     {
+      "title": "Regjeringen foreslår tiltak for å styrke avdøde barns rettssikkerhet",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-tiltak-for-a-styrke-avdode-barns-rettssikkerhet/id3196570/"
+     },
+     {
       "title": "Gi innspel til ny handlingsplan mot valdtekt",
       "date": "2026-12-09",
       "url": "https://www.regjeringen.no/no/aktuelt/gi-innspel-til-ny-handlingsplan-mot-valdtekt/id3196508/"
-     },
-     {
-      "title": "Høring om gjennomføring av returforordningen i norsk rett",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/"
-     },
-     {
-      "title": "Norge takker FNs torturkomite for konstruktiv dialog",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/jd/id463/",
@@ -465,6 +465,11 @@
     ],
     "news": [
      {
+      "title": "Invitasjon: Klimastatus: Dei indirekte konsekvensane av klimaendringane",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/klimastatus-dei-indirekte-konsekvensane-av-klimaendringane/id3196653/"
+     },
+     {
       "title": "Internasjonal skipsfart: Viktige framsteg for ny klimaavtale",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/"
@@ -473,11 +478,6 @@
       "title": "Vernar 16 skogområde i Trøndelag og Nordland",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/"
-     },
-     {
-      "title": "Senere oppstart av lisensfelling av ulv",
-      "date": "2026-11-30",
-      "url": "https://www.regjeringen.no/no/aktuelt/senere-oppstart-av-lisensfelling-av-ulv/id3195326/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kld/id668/",
@@ -513,19 +513,19 @@
     ],
     "news": [
      {
+      "title": "Inviterer til innspill om stortingsmelding om arealplanlegging og arkitektur",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/inviterer-til-innspill-om-stortingsmelding-om-arealplanlegging-og-arkitektur/id3196239/"
+     },
+     {
+      "title": "Presseinvitasjon: Presenterer endringar i byggereglane",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/presenterer-endringar-i-byggereglane/id3196761/"
+     },
+     {
       "title": "Presseinvitasjon: Overlevering av NOU om bustøtte",
       "date": "2026-12-09",
       "url": "https://www.regjeringen.no/no/aktuelt/overlevering-av-nou-om-bustotte/id3196486/"
-     },
-     {
-      "title": "Planarbeidet for Andøya Spaceport gjennomføres som statlig reguleringsplan",
-      "date": "2026-12-09",
-      "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/"
-     },
-     {
-      "title": "Regjeringen tar grep for mer ombygging og klimavennlig bygging",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kdd/id504/",
@@ -562,6 +562,11 @@
     ],
     "news": [
      {
+      "title": "553 millionar kroner til samfunnsnyttige- og humanitære organisasjonar i desember",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/553-millionar-kroner-til-samfunnsnyttige-og-humanitare-organisasjonar-i-desember/id3196562/"
+     },
+     {
       "title": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/"
@@ -570,11 +575,6 @@
       "title": "Ein strategi som er lettare å lese",
       "date": "2026-12-03",
       "url": "https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/"
-     },
-     {
-      "title": "Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kud/id545/",
@@ -615,19 +615,19 @@
     ],
     "news": [
      {
+      "title": "Elevundersøkelsen 2026: Motivasjonen går opp og mobbetallene fortsetter å gå ned",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/"
+     },
+     {
+      "title": "200 millioner kroner til forskning for mer digital motstandskraft",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/200-millioner-kroner-til-forskning-for-mer-digital-motstandskraft/id3196572/"
+     },
+     {
       "title": "Ny strategi for teknologikompetanse i forsvarssektoren",
       "date": "2026-12-08",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/"
-     },
-     {
-      "title": "Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?",
-      "date": "2026-12-07",
-      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/"
-     },
-     {
-      "title": "Rammeplanen for ingeniørutdanningen beholdes",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kd/id586/",
@@ -716,19 +716,19 @@
     ],
     "news": [
      {
-      "title": "Utbetalinga frå Havbruksfondet er klar",
-      "date": "2026-12-09",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-side4/id3196527/"
+      "title": "Norge, EU og Storbritannia enige om fiskeriavtale",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-eu-og-storbritannia-enige-om-fiskeriavtale/id3196763/"
      },
      {
-      "title": "Vil ha fleire unge inn i romsektoren",
-      "date": "2026-12-09",
-      "url": "https://www.regjeringen.no/no/aktuelt/vil-ha-fleire-unge-inn-i-romsektoren/id3196567/"
+      "title": "Lofotkommunene får innføre overnattingsavgift",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/"
      },
      {
-      "title": "To norske prosjekter får strategisk status",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/to-norske-prosjekter-far-strategisk-status/id3196278/"
+      "title": "ESA har forlengt dei mellombelse retningslinjene for tildeling av støtte som følgje av krisa i Midtausten (METSAF)",
+      "date": "2026-12-10",
+      "url": "https://www.regjeringen.no/no/aktuelt/esa-har-forlengt-dei-mellombelse-retningslinjene-sine-for-tildeling-av-stotte-som-folgje-av-krisa-i-midtausten-metsaf/id3196642/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-10",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -1774,7 +1774,7 @@
      "Frivillighet",
      "Fagskoler"
     ],
-    "updated": "2026-10-13",
+    "updated": "2026-12-10",
     "decided": "",
     "outcome": "",
     "nextStep": "Budsjetthøring i utdannings- og forskningskomiteen 19. og 20.10.2026. Fagkomiteens budsjettinnstilling avgis etter rammevedtaket (dato ikke publisert).",
@@ -1889,7 +1889,7 @@
      "Psykisk helse",
      "Frivillighet"
     ],
-    "updated": "2026-10-13",
+    "updated": "2026-12-10",
     "decided": "",
     "outcome": "",
     "nextStep": "Budsjetthøring i familie- og kulturkomiteen 19., 22. og 23.10.2026. Fagkomiteens budsjettinnstilling avgis etter rammevedtaket (dato ikke publisert).",
@@ -8289,17 +8289,17 @@
     "title": "Kraftfulle grep mot kriminelle nettverk",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Mari Holm Lønseth, Mahmoud Farahmand, Haagen Poppe og Anna Molberg om kraftfulle grep mot kriminelle nettverk",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Haagen Poppe, Mahmoud Farahmand, Mari Holm Lønseth)",
     "topics": [],
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:71 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200576"
    },
@@ -8308,19 +8308,95 @@
     "title": "Oppheve aldersgrense for kjøreseddel",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen, Ingunn Skogmo-Nordvang og Erlend Wiborg om å oppheve aldersgrense for kjøreseddel",
     "session": "2026-2027",
+    "status": "til_behandling",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "Samferdselskomiteen",
+    "ministry": "",
+    "proposer": "FrP (Bård Hoksrud, Erlend Wiborg, Frank Edvard Sve, Ingunn Skogmo-Nordvang, Liv Gustavsen, May Helen Hetland Ervik)",
+    "topics": [],
+    "updated": "2026-12-10",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Til behandling i komiteen.",
+    "reference": "Dokument 8:72 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577"
+   },
+   {
+    "id": "200578",
+    "title": "Ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
+    "fullTitle": "Representantforslag frå stortingsrepresentantane Siren Julianne Jensen og Une Bastholm om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
+    "session": "2026-2027",
     "status": "mottatt",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
     "committee": "",
     "ministry": "",
-    "proposer": "FrP (Bård Hoksrud, Erlend Wiborg, Frank Edvard Sve, Ingunn Skogmo-Nordvang, Liv Gustavsen, May Helen Hetland Ervik)",
+    "proposer": "MDG (Siren Julianne Jensen, Une Bastholm)",
     "topics": [],
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "decided": "",
     "outcome": "",
     "nextStep": "Venter på å bli referert og sendt til komité.",
-    "reference": "Dokument 8:72 S (2026–2027)",
-    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577"
+    "reference": "Dokument 8:73 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578"
+   },
+   {
+    "id": "200579",
+    "title": "Stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning",
+    "fullTitle": "Representantforslag frå stortingsrepresentantane Ove Trellevik, Erling Sande, Hans Edvard Askjer og Stig Even Lillestøl om å stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "Sp, KrF, H og FrP (Erling Sande, Hans Edvard Askjer, Ove Trellevik, Stig Even Lillestøl)",
+    "topics": [],
+    "updated": "2026-12-10",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:74 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200579"
+   },
+   {
+    "id": "200580",
+    "title": "En trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets, Morten Stordalen, Pål Morten Borgli, Rune Midtun, May Helen Hetland Ervik, Sylvi Listhaug og Marius Arion Nilsen om en trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "FrP (Morten Stordalen m.fl., 9 representanter)",
+    "topics": [],
+    "updated": "2026-12-10",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:75 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200580"
+   },
+   {
+    "id": "200581",
+    "title": "Tid og omsorg til barselkvinnene",
+    "fullTitle": "Representantforslag frå stortingsrepresentantane Kjersti Toppe, Bent-Joacim Bentzen og Ole Herman Sveian om tid og omsorg til barselkvinnene",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "Sp (Bent-Joacim Bentzen, Kjersti Toppe, Ole Herman Sveian)",
+    "topics": [],
+    "updated": "2026-12-10",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:76 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581"
    }
   ]
  },
@@ -9040,6 +9116,175 @@
   ]
  },
  "nytt": [
+  {
+   "d": "2026-12-10",
+   "t": "status",
+   "id": "200576",
+   "title": "Kraftfulle grep mot kriminelle nettverk",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Justiskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200576"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "status",
+   "id": "200577",
+   "title": "Oppheve aldersgrense for kjøreseddel",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Samferdselskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "ny",
+   "id": "200578",
+   "title": "Ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "ny",
+   "id": "200579",
+   "title": "Stogge prosessen med marint vern av Sognefjorden og sikre ei målretta forvaltning",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200579"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "ny",
+   "id": "200580",
+   "title": "En trygg kraftbalanse og nasjonal prioritering av kraft og nettkapasitet",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200580"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "ny",
+   "id": "200581",
+   "title": "Tid og omsorg til barselkvinnene",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "smk",
+   "title": "Halvårleg oppsummerande pressekonferanse",
+   "url": "https://www.regjeringen.no/no/aktuelt/halvarleg-oppsummerande-pressekonferanse/id3196649/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "dfd",
+   "title": "Regjeringa ber kommunane styrkje den digitale tryggleiken no",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-ber-kommunane-styrkje-den-digitale-tryggleiken-no/id3196657/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "fin",
+   "title": "Ny vurdering av finansieringsordning for krisehåndtering av forsikringsforetak",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-vurdering-av-finansieringsordning-for-krisehandtering-av-forsikringsforetak/id3196637/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "Ny rapport fra Teknisk beregningsutvalg for spesialisthelsetjenestens økonomi",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-rapport-fra-teknisk-beregningsutvalg-for-spesialisthelsetjenestens-okonomi/id3196762/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "jd",
+   "title": "Det nye Ø-krimsenteret åpner 1. januar: – Økonomisk kriminalitet truer tilliten til samfunnet vårt",
+   "url": "https://www.regjeringen.no/no/aktuelt/det-nye-o-krimsenteret-apner-1.-januar-okonomisk-kriminalitet-truer-tilliten-til-samfunnet-vart/id3196556/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "jd",
+   "title": "Regjeringen foreslår tiltak for å styrke avdøde barns rettssikkerhet",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-tiltak-for-a-styrke-avdode-barns-rettssikkerhet/id3196570/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kld",
+   "title": "Invitasjon: Klimastatus: Dei indirekte konsekvensane av klimaendringane",
+   "url": "https://www.regjeringen.no/no/aktuelt/klimastatus-dei-indirekte-konsekvensane-av-klimaendringane/id3196653/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kdd",
+   "title": "Inviterer til innspill om stortingsmelding om arealplanlegging og arkitektur",
+   "url": "https://www.regjeringen.no/no/aktuelt/inviterer-til-innspill-om-stortingsmelding-om-arealplanlegging-og-arkitektur/id3196239/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kdd",
+   "title": "Presseinvitasjon: Presenterer endringar i byggereglane",
+   "url": "https://www.regjeringen.no/no/aktuelt/presenterer-endringar-i-byggereglane/id3196761/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kud",
+   "title": "553 millionar kroner til samfunnsnyttige- og humanitære organisasjonar i desember",
+   "url": "https://www.regjeringen.no/no/aktuelt/553-millionar-kroner-til-samfunnsnyttige-og-humanitare-organisasjonar-i-desember/id3196562/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Elevundersøkelsen 2026: Motivasjonen går opp og mobbetallene fortsetter å gå ned",
+   "url": "https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "200 millioner kroner til forskning for mer digital motstandskraft",
+   "url": "https://www.regjeringen.no/no/aktuelt/200-millioner-kroner-til-forskning-for-mer-digital-motstandskraft/id3196572/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Norge, EU og Storbritannia enige om fiskeriavtale",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-eu-og-storbritannia-enige-om-fiskeriavtale/id3196763/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Lofotkommunene får innføre overnattingsavgift",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "ESA har forlengt dei mellombelse retningslinjene for tildeling av støtte som følgje av krisa i Midtausten (METSAF)",
+   "url": "https://www.regjeringen.no/no/aktuelt/esa-har-forlengt-dei-mellombelse-retningslinjene-sine-for-tildeling-av-stotte-som-folgje-av-krisa-i-midtausten-metsaf/id3196642/"
+  },
   {
    "d": "2026-12-09",
    "t": "ny",
@@ -14159,162 +14404,15 @@
    "ministry": "hod",
    "title": "Presseinvitasjon: Helsereformutvalet legg fram si utgreiing",
    "url": "https://www.regjeringen.no/no/aktuelt/helsereformutvalet-legg-fram-si-utgreiing/id3178280/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "kld",
-   "title": "Noreg har bevart meir enn 13 prosent av havområda våre",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-side/id3183603/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "nfd",
-   "title": "Fiskeri- og havministeren inviterer til dialogmøte om en framtidsrettet sjømatindustri",
-   "url": "https://www.regjeringen.no/no/aktuelt/fiskeri-og-havministeren-inviterer-til-dialogmote-om-en-framtidsrettet-sjomatindustri/id3183531/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "nfd",
-   "title": "Norge løftet betydningen av internasjonale maritime regler",
-   "url": "https://www.regjeringen.no/no/aktuelt/norge-loftet-betydningen-av-internasjonale-maritime-regler/id3183607/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "President Stubb og statsminister Støre i telefonsamtale med president Putin",
-   "url": "https://www.regjeringen.no/no/aktuelt/president-stubb-og-statsminister-store-i-telefonsamtale-med-president-putin/id3183597/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "aid",
-   "title": "Flere er unntatt arbeidstidsreglene",
-   "url": "https://www.regjeringen.no/no/aktuelt/flere-er-unntatt-arbeidstidsreglene/id3183596/"
-  },
-  {
-   "d": "2026-10-27",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Energiministeren besøkjer Ukraina",
-   "url": "https://www.regjeringen.no/no/aktuelt/energiministeren-besokjer-ukraina/id3183586/"
-  },
-  {
-   "d": "2026-10-26",
-   "t": "nyhet",
-   "ministry": "nfd",
-   "title": "Auksjon av nye oppdrettstillatelser holdes 11. november",
-   "url": "https://www.regjeringen.no/no/aktuelt/auksjon-av-nye-oppdrettstillatelser-holdes-11.-november/id3183522/"
-  },
-  {
-   "d": "2026-10-26",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Noreg tek opp att samarbeidet med Ungarn gjennom EØS-midlane",
-   "url": "https://www.regjeringen.no/no/aktuelt/noreg-tek-opp-att-samarbeidet-med-ungarn-gjennom-eos-midlane/id3183542/"
-  },
-  {
-   "d": "2026-10-26",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Uttalelse fra utenriksminister Espen Barth Eide om menneskerettighetssituasjonen i Iran",
-   "url": "https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-espen-barth-eide-om-menneskerettighetssituasjonen-i-iran/id3183373/"
-  },
-  {
-   "d": "2026-10-26",
-   "t": "nyhet",
-   "ministry": "ed",
-   "title": "Utdrag frå energiminister Terje Aaslands kalender for veke 44",
-   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-44/id3182372/"
-  },
-  {
-   "d": "2026-10-26",
-   "t": "nyhet",
-   "ministry": "jd",
-   "title": "Egenberedskapsuka: Her er de tre viktigste tingene du må gjøre for å være forberedt på krise og krig",
-   "url": "https://www.regjeringen.no/no/aktuelt/her-er-de-tre-viktigste-tingene-du-ma-gjore-for-a-vare-forberedt-pa-krise-og-krig/id3182366/"
-  },
-  {
-   "d": "2026-10-25",
-   "t": "nyhet",
-   "ministry": "jd",
-   "title": "Retur og utvisning av kriminelle på dagsorden på nordisk ministermøte",
-   "url": "https://www.regjeringen.no/no/aktuelt/retur-og-utvisning-av-kriminelle-pa-dagsorden-pa-nordisk-ministermote/id3182363/"
-  },
-  {
-   "d": "2026-10-25",
-   "t": "nyhet",
-   "ministry": "kld",
-   "title": "Klima- og miljøministeren reiser til naturtoppmøtet",
-   "url": "https://www.regjeringen.no/no/aktuelt/klima-og-miljoministeren-reiser-til-naturtoppmotet/id3182309/"
-  },
-  {
-   "d": "2026-10-24",
-   "t": "nyhet",
-   "ministry": "fin",
-   "title": "Finansminister Jens Stoltenberg møtte Ungarns statsminister Péter Magyar",
-   "url": "https://www.regjeringen.no/no/aktuelt/finansminister-jens-stoltenberg-motte-ungarns-statsminister-peter-magyar/id3182285/"
-  },
-  {
-   "d": "2026-10-24",
-   "t": "nyhet",
-   "ministry": "lmd",
-   "title": "Dei første pakkane med brunost er klare til avreise til Kina",
-   "url": "https://www.regjeringen.no/no/aktuelt/dei-forste-pakkane-med-brunost-er-klare-til-avreise-til-kina2/id3181670/"
-  },
-  {
-   "d": "2026-10-24",
-   "t": "nyhet",
-   "ministry": "lmd",
-   "title": "Svalbard globale frøkvelv får Princess of Asturias award for internasjonalt samarbeid",
-   "url": "https://www.regjeringen.no/no/aktuelt/svalbard-globale-frokvelv-far-princess-of-asturias-award-for-internasjonalt-samarbeid/id3181468/"
-  },
-  {
-   "d": "2026-10-23",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Endringar blant statssekretærane",
-   "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane17/id3181412/"
-  },
-  {
-   "d": "2026-10-23",
-   "t": "nyhet",
-   "ministry": "aid",
-   "title": "Tvungen lønnsnemnd i arbeidskonflikten mellom Fagforbundet og NHO Geneo",
-   "url": "https://www.regjeringen.no/no/aktuelt/tvungen-lonnsnemd/id3181464/"
-  },
-  {
-   "d": "2026-10-23",
-   "t": "nyhet",
-   "ministry": "aid",
-   "title": "Nå starter arbeidet med å modernisere yrkessykdomslista",
-   "url": "https://www.regjeringen.no/no/aktuelt/na-starter-arbeidet-med-a-modernisere-yrkessykdomslista/id3181399/"
-  },
-  {
-   "d": "2026-10-23",
-   "t": "nyhet",
-   "ministry": "fd",
-   "title": "John Olav Fuglem blir ny sjef Hæren",
-   "url": "https://www.regjeringen.no/no/aktuelt/john-olav-fuglem-blir-ny-sjef-haren/id3181393/"
-  },
-  {
-   "d": "2026-10-23",
-   "t": "nyhet",
-   "ministry": "kld",
-   "title": "Utvidar to verneområde med viktig våtmark",
-   "url": "https://www.regjeringen.no/no/aktuelt/utvidar-to-verneomrade-med-viktig-vatmark/id3181454/"
   }
  ],
  "status": {
-  "ranAt": "2026-12-09T17:59:12.131Z",
+  "ranAt": "2026-12-10T19:48:09.291Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 13
+  "newEvents": 21
  },
  "tema": {
   "tema": [
