@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "gov": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -716,6 +716,11 @@
     ],
     "news": [
      {
+      "title": "Næringsministeren til Agder tysdag 15. desember",
+      "date": "2026-12-13",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-side5/id3196999/"
+     },
+     {
       "title": "Norge og EU er enige om bilaterale fiskeriavtaler for 2027 for Nordsjøen, Skagerrak og Sverige-avtalen",
       "date": "2026-12-10",
       "url": "https://www.regjeringen.no/no/aktuelt/norge-og-eu-er-enige-om-bilaterale-fiskeriavtaler-for-2027-for-nordsjoen-skagerrak-og-sverige-avtalen/id3196809/"
@@ -724,11 +729,6 @@
       "title": "Norge, EU og Storbritannia enige om fiskeriavtale",
       "date": "2026-12-10",
       "url": "https://www.regjeringen.no/no/aktuelt/norge-eu-og-storbritannia-enige-om-fiskeriavtale/id3196763/"
-     },
-     {
-      "title": "Lofotkommunene får innføre overnattingsavgift",
-      "date": "2026-12-10",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
+      "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 51",
+      "date": "2026-12-13",
+      "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-51/id3197005/"
+     },
+     {
+      "title": "Norge gir 25 millioner kroner til sultrammede i Sudan",
+      "date": "2026-12-13",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/"
+     },
+     {
       "title": "Nye rettsakter i EØS-avtalen 10. desember",
       "date": "2026-12-11",
       "url": "https://www.regjeringen.no/no/aktuelt/nye-rettsakter-i-eos-avtalen-10.-desember/id3196790/"
-     },
-     {
-      "title": "Norge styrker beskyttelse av sivile i Ukraina",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/norge-styrker-beskyttelse-av-sivile-i-ukraina/id3196474/"
-     },
-     {
-      "title": "Eksportkontroll – oppdatering i varelistene",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/eksportkontroll-oppdatering-i-varelistene/id3196250/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-13",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -9379,6 +9379,27 @@
  },
  "nytt": [
   {
+   "d": "2026-12-13",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Næringsministeren til Agder tysdag 15. desember",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-side5/id3196999/"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Presseinformasjon: Utdrag frå Utanriksdepartementet sitt program veke 51",
+   "url": "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-51/id3197005/"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Norge gir 25 millioner kroner til sultrammede i Sudan",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/"
+  },
+  {
    "d": "2026-12-11",
    "t": "ny",
    "id": "200582",
@@ -14763,36 +14784,15 @@
    "ministry": "jd",
    "title": "Regjeringen vil styrke vernet mot spionasje og skadelig etterretningsvirksomhet",
    "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-styrke-vernet-mot-spionasje-og-skadelig-etterretningsvirksomhet/id3190660/"
-  },
-  {
-   "d": "2026-11-02",
-   "t": "nyhet",
-   "ministry": "kdd",
-   "title": "Godkjenner plan for batterifabrikk i Orkanger",
-   "url": "https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-batterifabrikk-i-orkanger/id3190343/"
-  },
-  {
-   "d": "2026-11-02",
-   "t": "nyhet",
-   "ministry": "kd",
-   "title": "Rekordmange studenter startet i høyere utdanning",
-   "url": "https://www.regjeringen.no/no/aktuelt/rekordmange-studenter-startet-i-hoyere-utdanning/id3190346/"
-  },
-  {
-   "d": "2026-11-02",
-   "t": "nyhet",
-   "ministry": "kd",
-   "title": "Presseinvitasjon: Utvalet om kunstig intelligens i høgare utdanning legg fram si utgreiing",
-   "url": "https://www.regjeringen.no/no/aktuelt/utvalet-om-kunstig-intelligens-i-hogare-utdanning-legg-fram-si-utgreiing/id3190334/"
   }
  ],
  "status": {
-  "ranAt": "2026-12-12T19:45:15.574Z",
+  "ranAt": "2026-12-13T19:11:46.456Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 0
+  "newEvents": 3
  },
  "tema": {
   "tema": [
