@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-07T17:33:08.447Z",
+ "ranAt": "2026-12-14T23:27:14.291Z",
  "stats": [
   {
    "id": "kpi",
@@ -669,7 +669,7 @@
    "table": "14669",
    "tableTitle": "14669: Offentlig forvaltnings utgifter (mill. kr), etter sektor, art, formål, statistikkvariabel og år",
    "sourceUrl": "https://www.ssb.no/statbank/table/14669/",
-   "updated": "2026-06-08",
+   "updated": "2026-12-08",
    "chosen": {
     "Sektor": "(utelatt)",
     "Art": "Totale utgifter (B+D)",
@@ -715,11 +715,11 @@
       },
       {
        "x": "2024",
-       "y": 114.9
+       "y": 114.1
       },
       {
        "x": "2025",
-       "y": 171.8
+       "y": 170.5
       }
      ]
     }
