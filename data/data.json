@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-16",
+ "fetched": "2026-12-17",
  "gov": {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -129,6 +129,11 @@
     ],
     "news": [
      {
+      "title": "150 millionar kroner til forsking på inkludering av barn og unge",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/"
+     },
+     {
       "title": "Regjeringa sender ny familievernforskrift på høyring: Ønskjer å dempe konflikt og fange opp risiko for barn",
       "date": "2026-12-09",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-sender-ny-familievernforskrift-pa-hoyring-onskjer-a-dempe-konflikt-og-fange-opp-risiko-for-barn/id3196058/"
@@ -137,11 +142,6 @@
       "title": "Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon",
       "date": "2026-12-04",
       "url": "https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/"
-     },
-     {
-      "title": "Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem",
-      "date": "2026-12-03",
-      "url": "https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/bfd/id298/",
@@ -273,6 +273,11 @@
     ],
     "news": [
      {
+      "title": "Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen",
+      "date": "2026-12-16",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/"
+     },
+     {
       "title": "Pressetilgjengelighet: Finansministeren vil redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning",
       "date": "2026-12-16",
       "url": "https://www.regjeringen.no/no/aktuelt/finansministeren-vil-redegjore-for-det-videre-arbeidet-med-oppfolgingen-av-sparebankutvalgets-utredning/id3197569/"
@@ -281,11 +286,6 @@
       "title": "Foreslår forenklinger i hvitvaskingsreglene og forbud mot kontantbetaling over 10 000 kroner",
       "date": "2026-12-11",
       "url": "https://www.regjeringen.no/no/aktuelt/foreslar-forenklinger-i-hvitvaskingsreglene-og-forbud-mot-kontantbetaling-over-10-000-kroner/id3196891/"
-     },
-     {
-      "title": "Ny vurdering av finansieringsordning for krisehåndtering av forsikringsforetak",
-      "date": "2026-12-10",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-vurdering-av-finansieringsordning-for-krisehandtering-av-forsikringsforetak/id3196637/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fin/id216/",
@@ -321,19 +321,19 @@
     ],
     "news": [
      {
+      "title": "Endringer i lover og regler fra 1. januar 2027 fra Forsvarsdepartementet",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-forsvarsdepartementet-1.-januar-2027-fra/id3197715/"
+     },
+     {
+      "title": "Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
+     },
+     {
       "title": "Planarbeidet for Andøya Spaceport gjennomføres som statlig reguleringsplan",
       "date": "2026-12-09",
       "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/"
-     },
-     {
-      "title": "Ny strategi for teknologikompetanse i forsvarssektoren",
-      "date": "2026-12-08",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/"
-     },
-     {
-      "title": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
-      "date": "2026-12-04",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/fd/id380/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Regjeringen legger frem Demensplan 2035",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-demensplan-2035/id3197686/"
+     },
+     {
       "title": "Regjeringen mottok BPA-innstilling fra ekspertutvalg",
       "date": "2026-12-16",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-mottok-bpa-innstilling-fra-ekspertutvalg/id3197488/"
@@ -377,11 +382,6 @@
       "title": "Regjeringen gir 103 millioner kroner til sju forskningsprosjekter om kvinnehelse",
       "date": "2026-12-16",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-sju-forskningsprosjekter-om-kvinnehelse/id3196592/"
-     },
-     {
-      "title": "Presseinvitasjon: Regjeringen legger frem ny demensplan",
-      "date": "2026-12-14",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-ny-demensplan/id3197044/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -615,19 +615,19 @@
     ],
     "news": [
      {
+      "title": "Stadig færre førsteklassingar får si eiga digitale eining",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/"
+     },
+     {
+      "title": "Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/"
+     },
+     {
       "title": "Nå innføres kjønnsnøytrale kvoter i høyere utdanning",
       "date": "2026-12-16",
       "url": "https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/"
-     },
-     {
-      "title": "Høyring: Forslag til endringar for fagskular, høgskular og universitet i Nasjonalt kvalifikasjonsrammeverk",
-      "date": "2026-12-15",
-      "url": "https://www.regjeringen.no/no/aktuelt/hoyring-forslag-til-endringar-for-fagskular-hogskular-og-universitet-i-nasjonalt-kvalifikasjonsrammeverk/id3197195/"
-     },
-     {
-      "title": "Ny rapport om kompetansebehovet innen realfag og teknologi: Størst mangel på fagarbeidere",
-      "date": "2026-12-14",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-rapport-om-kompetansebehovet-innen-realfag-og-teknologi-storst-mangel-pa-fagarbeidere/id3196984/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kd/id586/",
@@ -716,19 +716,19 @@
     ],
     "news": [
      {
+      "title": "Førebels kvote på makrell på 83 858 tonn i 2027",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/forebels-kvote-pa-makrell-pa-83858-tonn-i-2027/id3197786/"
+     },
+     {
+      "title": "Europakommisjonen har vedteke ei ny gruppeunntaksforordning om offentleg støtte (GBER)",
+      "date": "2026-12-17",
+      "url": "https://www.regjeringen.no/no/aktuelt/europakommisjonen-har-vedteke-ei-ny-gruppeunntaksforordning-om-offentleg-stotte-gber/id3197719/"
+     },
+     {
       "title": "Regjeringen foreslår ny lov om investeringskontroll",
       "date": "2026-12-16",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/"
-     },
-     {
-      "title": "Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar",
-      "date": "2026-12-16",
-      "url": "https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/"
-     },
-     {
-      "title": "Norge og Storbritannia har inngått kyststatsavtale om norsk vårgytende sild",
-      "date": "2026-12-15",
-      "url": "https://www.regjeringen.no/no/aktuelt/kyststatsavtale/id3197415/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -1786,7 +1786,7 @@
     "title": "Statsbudsjettet 2027 – Samferdselskomiteen",
     "fullTitle": "Statsbudsjett 2027",
     "session": "2026-2027",
-    "status": "til_behandling",
+    "status": "behandlet",
     "type": "budsjett",
     "docGroup": "proposisjon",
     "committee": "Samferdselskomiteen",
@@ -1828,9 +1828,9 @@
      "Fagskoler"
     ],
     "updated": "2026-12-09",
-    "decided": "",
-    "outcome": "",
-    "nextStep": "Budsjetthøring i samferdselskomiteen 19. og 23.10.2026. Fagkomiteens budsjettinnstilling avgis etter rammevedtaket (dato ikke publisert).",
+    "decided": "2026-12-16",
+    "outcome": "Vedtatt: 52 for, 49 mot.",
+    "nextStep": "",
     "reference": "Prop. 1 S (2026–2027); Innst. 13 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200444"
    },
@@ -1901,7 +1901,7 @@
     "title": "Statsbudsjettet 2027 – Arbeids- og sosialkomiteen",
     "fullTitle": "Statsbudsjett 2027",
     "session": "2026-2027",
-    "status": "til_behandling",
+    "status": "behandlet",
     "type": "budsjett",
     "docGroup": "proposisjon",
     "committee": "Arbeids- og sosialkomiteen",
@@ -1944,9 +1944,9 @@
      "Frivillighet"
     ],
     "updated": "2026-12-09",
-    "decided": "",
-    "outcome": "",
-    "nextStep": "Budsjetthøring i arbeids- og sosialkomiteen 14. og 15.10.2026. Fagkomiteens budsjettinnstilling avgis etter rammevedtaket (dato ikke publisert).",
+    "decided": "2026-12-16",
+    "outcome": "Vedtatt: 52 for, 49 mot.",
+    "nextStep": "",
     "reference": "Prop. 1 S (2026–2027); Innst. 15 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446"
    },
@@ -7352,7 +7352,9 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Erlend Svardal Bøe, Haagen Poppe)",
-    "topics": [],
+    "topics": [
+     "Rusmidler"
+    ],
     "updated": "2026-11-24",
     "decided": "",
     "outcome": "",
@@ -7736,7 +7738,42 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "",
-    "topics": [],
+    "topics": [
+     "Energi",
+     "Sysselsetting",
+     "Fiskerier",
+     "Handel",
+     "Forurensning",
+     "Internasjonalt samarbeid",
+     "Forskning",
+     "Departementer",
+     "Olje og gass",
+     "Avgifter",
+     "Priser og konkurranseforhold",
+     "Statslån",
+     "Banker",
+     "Havbruk",
+     "Varehandel",
+     "Forbrukersaker",
+     "Utenrikshandel",
+     "Næringsliv",
+     "Næringsutvikling",
+     "Bergverk",
+     "Statlig eierskap",
+     "Fylkeskommunenes økonomi",
+     "Kommunenes økonomi",
+     "Miljøvern",
+     "Sjøfart",
+     "Sikkerhet til sjøs",
+     "Statsforvaltning",
+     "Statseiendommer",
+     "Eu/eøs",
+     "Svalbard",
+     "Kommunikasjonsteknologi",
+     "Samfunnssikkerhet",
+     "Trygder",
+     "Industri"
+    ],
     "updated": "2026-12-15",
     "decided": "",
     "outcome": "",
@@ -8066,7 +8103,11 @@
     "committee": "Finanskomiteen",
     "ministry": "",
     "proposer": "H (Anne Kristine Linnestad, Erlend Svardal Bøe, Erlend Larsen, Trond Helleland, Tone Wilhelmsen Trøen)",
-    "topics": [],
+    "topics": [
+     "Varehandel",
+     "Forbrukersaker",
+     "Rusmidler"
+    ],
     "updated": "2026-11-26",
     "decided": "",
     "outcome": "",
@@ -8085,7 +8126,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "R (Seher Aydar)",
-    "topics": [],
+    "topics": [
+     "Helsevesen",
+     "Forbrukersaker"
+    ],
     "updated": "2026-11-26",
     "decided": "",
     "outcome": "",
@@ -8104,7 +8148,10 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "H (Margret Hagerup, Mahmoud Farahmand, Mari Holm Lønseth, Tone Wilhelmsen Trøen)",
-    "topics": [],
+    "topics": [
+     "Strafferett",
+     "Politi og påtalemyndighet"
+    ],
     "updated": "2026-11-26",
     "decided": "",
     "outcome": "",
@@ -8123,7 +8170,10 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "Sp (Geir Pollestad, Kjersti Toppe)",
-    "topics": [],
+    "topics": [
+     "Familie",
+     "Omsorgstjenester"
+    ],
     "updated": "2026-11-26",
     "decided": "",
     "outcome": "",
@@ -8142,7 +8192,10 @@
     "committee": "Justiskomiteen",
     "ministry": "",
     "proposer": "KrF og Sp (Ida Lindtveit Røse, Kjersti Toppe)",
-    "topics": [],
+    "topics": [
+     "Forskning",
+     "Politi og påtalemyndighet"
+    ],
     "updated": "2026-11-26",
     "decided": "",
     "outcome": "",
@@ -8267,7 +8320,10 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "Sp (Bent-Joacim Bentzen, Erling Sande, Geir Inge Lien, Geir Pollestad)",
-    "topics": [],
+    "topics": [
+     "Sjøfart",
+     "Samfunnssikkerhet"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -8286,7 +8342,9 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Anne Kristine Linnestad, Erlend Larsen, Tage Pettersen, Trond Helleland)",
-    "topics": [],
+    "topics": [
+     "Jernbaner"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -8324,7 +8382,10 @@
     "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "FrP (Bård Hoksrud, Erlend Wiborg, Frank Edvard Sve, Ingunn Skogmo-Nordvang, Liv Gustavsen, May Helen Hetland Ervik)",
-    "topics": [],
+    "topics": [
+     "Vegtrafikk",
+     "Jernbaner"
+    ],
     "updated": "2026-12-03",
     "decided": "",
     "outcome": "",
@@ -8386,7 +8447,9 @@
     "committee": "Helse- og omsorgskomiteen",
     "ministry": "",
     "proposer": "KrF (Hans Edvard Askjer, Ida Lindtveit Røse, Jorunn Gleditsch Lossius)",
-    "topics": [],
+    "topics": [
+     "Omsorgstjenester"
+    ],
     "updated": "2026-12-07",
     "decided": "",
     "outcome": "",
@@ -8848,17 +8911,17 @@
     "title": "Reversere teoretiseringa av norsk skole og kutte timetall",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Utdannings- og forskningskomiteen",
     "ministry": "",
     "proposer": "R (Hege Bae Nyholt, Marie Sneve Martinussen, Remi Sølvberg)",
     "topics": [],
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:79 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200592"
    },
@@ -8867,17 +8930,17 @@
     "title": "Sikre togpendlerne tog fremfor buss for tog",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "FrP (Bård Hoksrud m.fl., 10 representanter)",
     "topics": [],
     "updated": "2026-12-16",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:81 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593"
    },
@@ -8886,36 +8949,36 @@
     "title": "Hastetiltak for togkapasiteten",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "Sp (Bengt Fasteraune, Geir Inge Lien, Trygve Slagsvold Vedum)",
     "topics": [],
     "updated": "2026-12-16",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:82 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594"
    },
    {
     "id": "200595",
     "title": "Sikre at integrering fører til arbeid, ikke stønadsavhengighet",
-    "fullTitle": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om  å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Arbeids- og sosialkomiteen",
     "ministry": "",
     "proposer": "H (Anna Molberg, Amalie Gunnufsen, Erlend Svardal Bøe, Haagen Poppe, Tage Pettersen)",
     "topics": [],
     "updated": "2026-12-16",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:83 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595"
    },
@@ -8924,19 +8987,57 @@
     "title": "Trygge veier for alle trafikanter",
     "fullTitle": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter",
     "session": "2026-2027",
-    "status": "mottatt",
+    "status": "til_behandling",
     "type": "alminneligsak",
     "docGroup": "representantforslag",
-    "committee": "",
+    "committee": "Samferdselskomiteen",
     "ministry": "",
     "proposer": "FrP (Bård Hoksrud, Frank Edvard Sve, Ingunn Skogmo-Nordvang, Liv Gustavsen, May Helen Hetland Ervik)",
     "topics": [],
     "updated": "2026-12-16",
     "decided": "",
     "outcome": "",
-    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "nextStep": "Til behandling i komiteen.",
     "reference": "Dokument 8:84 S (2026–2027)",
     "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200596"
+   },
+   {
+    "id": "200598",
+    "title": "Frita husholdningene fra nettleie",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å frita husholdningene fra nettleie",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "KrF (Hans Edvard Askjer, Harry Valderhaug, Jorunn Gleditsch Lossius)",
+    "topics": [],
+    "updated": "2026-12-17",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:86 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200598"
+   },
+   {
+    "id": "200599",
+    "title": "Gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke",
+    "fullTitle": "Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke",
+    "session": "2026-2027",
+    "status": "mottatt",
+    "type": "alminneligsak",
+    "docGroup": "representantforslag",
+    "committee": "",
+    "ministry": "",
+    "proposer": "KrF (Hans Edvard Askjer, Harry Valderhaug, Jorunn Gleditsch Lossius)",
+    "topics": [],
+    "updated": "2026-12-17",
+    "decided": "",
+    "outcome": "",
+    "nextStep": "Venter på å bli referert og sendt til komité.",
+    "reference": "Dokument 8:87 S (2026–2027)",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200599"
    }
   ]
  },
@@ -9656,6 +9757,149 @@
   ]
  },
  "nytt": [
+  {
+   "d": "2026-12-17",
+   "t": "ny",
+   "id": "200598",
+   "title": "Frita husholdningene fra nettleie",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200598"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "ny",
+   "id": "200599",
+   "title": "Gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke",
+   "status": "mottatt",
+   "committee": "",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200599"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "bfd",
+   "title": "150 millionar kroner til forsking på inkludering av barn og unge",
+   "url": "https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "Endringer i lover og regler fra 1. januar 2027 fra Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-forsvarsdepartementet-1.-januar-2027-fra/id3197715/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "fd",
+   "title": "Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "Regjeringen legger frem Demensplan 2035",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-demensplan-2035/id3197686/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Stadig færre førsteklassingar får si eiga digitale eining",
+   "url": "https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "kd",
+   "title": "Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Førebels kvote på makrell på 83 858 tonn i 2027",
+   "url": "https://www.regjeringen.no/no/aktuelt/forebels-kvote-pa-makrell-pa-83858-tonn-i-2027/id3197786/"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Europakommisjonen har vedteke ei ny gruppeunntaksforordning om offentleg støtte (GBER)",
+   "url": "https://www.regjeringen.no/no/aktuelt/europakommisjonen-har-vedteke-ei-ny-gruppeunntaksforordning-om-offentleg-stotte-gber/id3197719/"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "status",
+   "id": "200592",
+   "title": "Reversere teoretiseringa av norsk skole og kutte timetall",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Utdannings- og forskningskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200592"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "status",
+   "id": "200593",
+   "title": "Sikre togpendlerne tog fremfor buss for tog",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Samferdselskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "status",
+   "id": "200594",
+   "title": "Hastetiltak for togkapasiteten",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Samferdselskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "status",
+   "id": "200595",
+   "title": "Sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Arbeids- og sosialkomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "status",
+   "id": "200596",
+   "title": "Trygge veier for alle trafikanter",
+   "from": "mottatt",
+   "to": "til_behandling",
+   "outcome": "",
+   "committee": "Samferdselskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200596"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "nyhet",
+   "ministry": "fin",
+   "title": "Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/"
+  },
   {
    "d": "2026-12-16",
    "t": "ny",
@@ -10541,6 +10785,30 @@
    "ministry": "nfd",
    "title": "ESA har forlengt dei mellombelse retningslinjene for tildeling av støtte som følgje av krisa i Midtausten (METSAF)",
    "url": "https://www.regjeringen.no/no/aktuelt/esa-har-forlengt-dei-mellombelse-retningslinjene-sine-for-tildeling-av-stotte-som-folgje-av-krisa-i-midtausten-metsaf/id3196642/"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "vedtak",
+   "id": "200444",
+   "title": "Statsbudsjettet 2027 – Samferdselskomiteen",
+   "from": "til_behandling",
+   "to": "behandlet",
+   "outcome": "Vedtatt: 52 for, 49 mot.",
+   "committee": "Samferdselskomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200444"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "vedtak",
+   "id": "200446",
+   "title": "Statsbudsjettet 2027 – Arbeids- og sosialkomiteen",
+   "from": "til_behandling",
+   "to": "behandlet",
+   "outcome": "Vedtatt: 52 for, 49 mot.",
+   "committee": "Arbeids- og sosialkomiteen",
+   "ministry": "",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446"
   },
   {
    "d": "2026-12-09",
@@ -14917,163 +15185,15 @@
    "committee": "Næringskomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200505"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "status",
-   "id": "200501",
-   "title": "Riksrevisjonens oppfølging av forvaltningsrevisjoner som er behandlet av Stortinget",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200501"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "status",
-   "id": "200502",
-   "title": "Riksrevisjonens årlige rapportering til Stortinget om regnskapsrevisjon",
-   "from": "mottatt",
-   "to": "til_behandling",
-   "outcome": "",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200502"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "ny",
-   "id": "200508",
-   "title": "Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner (L-delen)",
-   "status": "til_behandling",
-   "committee": "Arbeids- og sosialkomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200508"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "ny",
-   "id": "200509",
-   "title": "Endringer i EØS-vareloven mv. (gjennomføring av markedstilsynsforordningen) og samtykke til godkjenning av EØS-komiteens beslutning nr. 317/2023 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1020 om markedstilsyn og produktsamsvar (L-delen)",
-   "status": "til_behandling",
-   "committee": "Næringskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200509"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Nordisk middagsmøte med president Zelenskyj",
-   "url": "https://www.regjeringen.no/no/aktuelt/nordisk-middagsmote-med-president-zelenskyj/id3192268/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "dfd",
-   "title": "Vil styrke digital sikkerhet i kommunene",
-   "url": "https://www.regjeringen.no/no/aktuelt/vil-styrke-digital-sikkerhet-i-kommunene/id3192183/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "kud",
-   "title": "Regjeringa vil bruke Gamle Munch på Tøyen som teaterhus med biscener for Nationaltheatret",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringa-vil-bruke-gamle-munch-pa-toyen-som-teaterhus-med-biscener-for-nationaltheatret/id3192180/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "ny",
-   "id": "200506",
-   "title": "At staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "ny",
-   "id": "200507",
-   "title": "Et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200507"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Støre deltar på nordisk møte med Zelenskyj",
-   "url": "https://www.regjeringen.no/no/aktuelt/store-deltar-pa-nordisk-mote-med-zelenskyj/id3192185/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "fd",
-   "title": "Ber etatane utarbeida tiltak",
-   "url": "https://www.regjeringen.no/no/aktuelt/ber-etatane-utarbeida-tiltak/id3192243/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "kld",
-   "title": "Klima- og miljøministeren besøker Gaula",
-   "url": "https://www.regjeringen.no/no/aktuelt/klima-og-miljoministeren-besoker-gaula/id3192187/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "kud",
-   "title": "Presseinvitasjon: Kultur- og likestillingsministeren inviterer til pressekonferanse om Nationaltheatret",
-   "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-kultur-og-likestillingsministeren-inviterer-til-pressekonferanse-om-nationaltheatret/id3192094/"
-  },
-  {
-   "d": "2026-11-10",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Presseinformasjon: Nordisk-afrikansk utanriksministermøte i Oslo 19.–20. november",
-   "url": "https://www.regjeringen.no/no/aktuelt/nordisk-afrikansk-utanriksministermote-i-oslo-19.20.-november/id3192188/"
-  },
-  {
-   "d": "2026-11-09",
-   "t": "nyhet",
-   "ministry": "smk",
-   "title": "Statsministeren og klima- og miljøministeren til FNs klimaforhandlinger",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-side/id3192164/"
-  },
-  {
-   "d": "2026-11-09",
-   "t": "nyhet",
-   "ministry": "lmd",
-   "title": "Rekordstore lagre med norske poteter",
-   "url": "https://www.regjeringen.no/no/aktuelt/rekordstore-lagre-med-norske-poteter/id3192109/"
-  },
-  {
-   "d": "2026-11-09",
-   "t": "nyhet",
-   "ministry": "dfd",
-   "title": "Regjeringen vil ha en kontrollert vekst av samfunnsnyttige datasentre i Norge",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-ha-en-kontrollert-vekst-av-samfunnsnyttige-datasentre-i-norge/id3192054/"
-  },
-  {
-   "d": "2026-11-09",
-   "t": "nyhet",
-   "ministry": "kld",
-   "title": "Norge gir Brasil 600 millioner kroner for historisk lav avskoging i Amazonas",
-   "url": "https://www.regjeringen.no/no/aktuelt/norge-gir-brasil-600-millioner-kroner-for-historisk-lav-avskoging-i-amazonas/id3192085/"
   }
  ],
  "status": {
-  "ranAt": "2026-12-16T15:27:10.826Z",
+  "ranAt": "2026-12-17T11:00:42.515Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 14
+  "newEvents": 18
  },
  "tema": {
   "tema": [
