@@ -562,6 +562,11 @@
     ],
     "news": [
      {
+      "title": "Rekordhøg utbetaling til frivillige organisasjonar",
+      "date": "2026-12-21",
+      "url": "https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/"
+     },
+     {
       "title": "Forslag til ny lov vil gjøre det enklere for frivilligheten",
       "date": "2026-12-18",
       "url": "https://www.regjeringen.no/no/aktuelt/forslag-til-ny-lov-vil-gjore-det-enklere-for-frivilligheten/id3197599/"
@@ -570,11 +575,6 @@
       "title": "Utredning om operapensjonsordningen sendes på høring",
       "date": "2026-12-17",
       "url": "https://www.regjeringen.no/no/aktuelt/utredning-om-operapensjonsordningen-sendes-pa-horing/id3197799/"
-     },
-     {
-      "title": "Nytt styre i Fond for lyd og bilde 2027–2029",
-      "date": "2026-12-17",
-      "url": "https://www.regjeringen.no/no/aktuelt/nytt-styre-i-fond-for-lyd-og-bilde-20272029/id3197808/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kud/id545/",
@@ -716,6 +716,11 @@
     ],
     "news": [
      {
+      "title": "Tydeligere regler for næringslivet på Svalbard",
+      "date": "2026-12-21",
+      "url": "https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/"
+     },
+     {
       "title": "Senja kommune får innføre overnattingsavgift",
       "date": "2026-12-21",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-side13/id3198149/"
@@ -724,11 +729,6 @@
       "title": "Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul",
       "date": "2026-12-19",
       "url": "https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/"
-     },
-     {
-      "title": "Årets rapporter om lakseluspåvirkning er klare",
-      "date": "2026-12-18",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-side12/id3198120/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -10083,6 +10083,20 @@
   {
    "d": "2026-12-21",
    "t": "nyhet",
+   "ministry": "kud",
+   "title": "Rekordhøg utbetaling til frivillige organisasjonar",
+   "url": "https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Tydeligere regler for næringslivet på Svalbard",
+   "url": "https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "nyhet",
    "ministry": "smk",
    "title": "Endringar blant dei politiske rådgivarane",
    "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-dei-politiske-radgivarane12/id3198287/"
@@ -15511,32 +15525,15 @@
    "ministry": "nfd",
    "title": "Departementet og fiskesalgslagene samlet til årlig forvaltningsmøte",
    "url": "https://www.regjeringen.no/no/aktuelt/departementet-og-fiskesalgslagene-samlet-til-arlig-forvaltningsmote/id3193415/"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "nyhet",
-   "ministry": "nfd",
-   "title": "Næringsministeren til Trøndelag",
-   "url": "https://www.regjeringen.no/no/aktuelt/naringsministeren-til-trondelag/id3193419/"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "ny",
-   "id": "200520",
-   "title": "Økt boligbygging ved å gi raskere refusjon for merverdiavgift på infrastruktur som overføres til det offentlige",
-   "status": "mottatt",
-   "committee": "",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200520"
   }
  ],
  "status": {
-  "ranAt": "2026-12-21T11:56:08.617Z",
+  "ranAt": "2026-12-21T13:34:27.247Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 11
+  "newEvents": 2
  },
  "tema": {
   "tema": [
@@ -16039,7 +16036,7 @@
    }
   },
   "tall": {
-   "ranAt": "2026-12-14T23:27:14.291Z",
+   "ranAt": "2026-12-21T13:32:24.097Z",
    "stats": [
     {
      "id": "kpi",
