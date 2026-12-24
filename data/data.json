@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "gov": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -417,6 +417,11 @@
     ],
     "news": [
      {
+      "title": "Veiledning om kommunenes håndtering av innsynskrav",
+      "date": "2026-12-23",
+      "url": "https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/"
+     },
+     {
       "title": "Ny norsk dommer ved Den europeiske menneskerettsdomstolen – innstilling fra innstillingskomiteen",
       "date": "2026-12-23",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-norsk-dommer-ved-den-europeiske-menneskerettsdomstolen-innstilling-fra-innstillingskomiteen/id3198462/"
@@ -425,11 +430,6 @@
       "title": "Ikke glem IT-sikkerheten selv om julefreden senker seg",
       "date": "2026-12-23",
       "url": "https://www.regjeringen.no/no/aktuelt/ikke-glem-it-sikkerheten-selv-om-julefreden-senker-seg/id3198499/"
-     },
-     {
-      "title": "Foreslår å gi norske myndigheter bedre verktøy i bekjempelsen av terrorhandlinger og alvorlig kriminalitet",
-      "date": "2026-12-21",
-      "url": "https://www.regjeringen.no/no/aktuelt/foreslar-a-gi-norske-myndigheter-bedre-verktoy-i-bekjempelsen-av-terrorhandlinger-og-alvorlig-kriminalitet/id3198336/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/jd/id463/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10102,6 +10102,13 @@
   {
    "d": "2026-12-23",
    "t": "nyhet",
+   "ministry": "jd",
+   "title": "Veiledning om kommunenes håndtering av innsynskrav",
+   "url": "https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "nyhet",
    "ministry": "aid",
    "title": "Utenforskap rammer oftere de uten fullført videregående",
    "url": "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/"
@@ -15450,27 +15457,15 @@
    "committee": "Kontroll- og konstitusjonskomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200340"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200338",
-   "title": "Riksrevisjonen si undersøking av kommunale helse- og omsorgstenester til eldre",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200338"
   }
  ],
  "status": {
-  "ranAt": "2026-12-23T11:34:28.610Z",
+  "ranAt": "2026-12-24T11:37:43.112Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 9
+  "newEvents": 1
  },
  "tema": {
   "tema": [
