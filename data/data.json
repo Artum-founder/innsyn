@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "gov": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-25",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -34,6 +34,11 @@
     ],
     "news": [
      {
+      "title": "Fellesuttalelse fra lederne i de nordiske og baltiske landene",
+      "date": "2026-12-25",
+      "url": "https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/"
+     },
+     {
       "title": "Endringar blant dei politiske rådgivarane",
       "date": "2026-12-21",
       "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-dei-politiske-radgivarane12/id3198287/"
@@ -42,11 +47,6 @@
       "title": "Tidspunkt for nøkkeloverrekkelse",
       "date": "2026-12-21",
       "url": "https://www.regjeringen.no/no/aktuelt/tidspunkt-for-nokkeloverrekkelse/id3198293/"
-     },
-     {
-      "title": "Endringar blant statssekretærane",
-      "date": "2026-12-21",
-      "url": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane19/id3198282/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/smk/id875/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-25",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10100,6 +10100,13 @@
  },
  "nytt": [
   {
+   "d": "2026-12-25",
+   "t": "nyhet",
+   "ministry": "smk",
+   "title": "Fellesuttalelse fra lederne i de nordiske og baltiske landene",
+   "url": "https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/"
+  },
+  {
    "d": "2026-12-23",
    "t": "nyhet",
    "ministry": "jd",
@@ -15445,22 +15452,10 @@
    "committee": "Kontroll- og konstitusjonskomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200337"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200340",
-   "title": "Riksrevisjonens årsmelding 2025",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200340"
   }
  ],
  "status": {
-  "ranAt": "2026-12-24T11:37:43.112Z",
+  "ranAt": "2026-12-25T11:36:51.194Z",
   "refreshed": [
    "storting",
    "nyheter"
