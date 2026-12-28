@@ -15430,12 +15430,12 @@
   }
  ],
  "status": {
-  "ranAt": "2026-12-28T13:16:59.811Z",
+  "ranAt": "2026-12-28T14:52:48.752Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 5
+  "newEvents": 0
  },
  "tema": {
   "tema": [
@@ -15938,7 +15938,7 @@
    }
   },
   "tall": {
-   "ranAt": "2026-12-21T13:32:24.097Z",
+   "ranAt": "2026-12-28T14:50:48.918Z",
    "stats": [
     {
      "id": "kpi",
