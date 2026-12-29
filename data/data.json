@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "gov": {
-  "fetched": "2026-12-28",
+  "fetched": "2026-12-29",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -82,6 +82,11 @@
     ],
     "news": [
      {
+      "title": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
+      "date": "2026-12-29",
+      "url": "https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/"
+     },
+     {
       "title": "Utenforskap rammer oftere de uten fullført videregående",
       "date": "2026-12-23",
       "url": "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/"
@@ -90,11 +95,6 @@
       "title": "Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste",
       "date": "2026-12-21",
       "url": "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/"
-     },
-     {
-      "title": "Endringer i trygdereglene for lokalt ansatte ved norske utenriksstasjoner",
-      "date": "2026-12-18",
-      "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-trygdereglene-for-lokalt-ansatte-ved-norske-utenriksstasjoner/id3197981/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/aid/id165/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Regjeringen innfører strengere regulering av solarium",
+      "date": "2026-12-29",
+      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/"
+     },
+     {
       "title": "Nær full uttelling av investeringstilskudd til heldøgns omsorgsplasser i 2026",
       "date": "2026-12-28",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-nar-full-uttelling-av-investeringstilskudd-til-heldogns-omsorgsplasser-i-2026side/id3198548/"
@@ -377,11 +382,6 @@
       "title": "Endringar i lovar og forskrifter frå 1. januar 2027 frå Helse- og omsorgsdepartementet",
       "date": "2026-12-18",
       "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-forskrifter-fra-1.-januar-2027-fra-helse-og-omsorgsdepartementet/id3197592/"
-     },
-     {
-      "title": "Innsynskrav om vannverk i flere kommuner",
-      "date": "2026-12-18",
-      "url": "https://www.regjeringen.no/no/aktuelt/innsynskrav-om-vannverk-i-flere-kommuner/id3197938/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -513,6 +513,11 @@
     ],
     "news": [
      {
+      "title": "Startlån skal gjøre det enklere å få tak i arbeidskraft",
+      "date": "2026-12-29",
+      "url": "https://www.regjeringen.no/no/aktuelt/startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/id3198614/"
+     },
+     {
       "title": "Godkjenner plan for gondol i Vefsn kommune",
       "date": "2026-12-22",
       "url": "https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-gondol-i-vefsn-kommune/id3198417/"
@@ -521,11 +526,6 @@
       "title": "Departementet svarer ut anbefalingene fra valgobservasjon av stortingsvalget i 2025",
       "date": "2026-12-22",
       "url": "https://www.regjeringen.no/no/aktuelt/departementet-svarer-ut-anbefalingene-fra-valgobservasjon-av-stortingsvalget-i-2025/id3198421/"
-     },
-     {
-      "title": "Regjeringen styrker seks kommuner i Nord-Norge med ny ordning for forsvarskommuner",
-      "date": "2026-12-21",
-      "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-seks-kommuner-i-nord-norge-med-ny-ordning-for-kommuner/id3198300/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/kdd/id504/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
+      "title": "Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter",
+      "date": "2026-12-29",
+      "url": "https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/"
+     },
+     {
+      "title": "Utenriksdepartementet innfører reiseadvarsel for Cuba",
+      "date": "2026-12-28",
+      "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-innforer-reiseadvarsel-for-cuba/id3198602/"
+     },
+     {
       "title": "Uttalelse fra utenriksministeren om USAs angrep på Cuba",
       "date": "2026-12-28",
       "url": "https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksministeren-om-usas-angrep-pa-cuba/id3198599/"
-     },
-     {
-      "title": "Norsk støtte styrker motstandskraften",
-      "date": "2026-12-21",
-      "url": "https://www.regjeringen.no/no/aktuelt/norsk-stotte-styrker-motstandskraften/id3198316/"
-     },
-     {
-      "title": "Utenriksdepartementet skjerper reiseadvarselen for Mosambik",
-      "date": "2026-12-18",
-      "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-skjerper-reiseadvarselen-for-mosambik/id3198160/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-28",
+  "fetched": "2026-12-29",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10100,6 +10100,41 @@
  },
  "nytt": [
   {
+   "d": "2026-12-29",
+   "t": "nyhet",
+   "ministry": "aid",
+   "title": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
+   "url": "https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "Regjeringen innfører strengere regulering av solarium",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "nyhet",
+   "ministry": "kdd",
+   "title": "Startlån skal gjøre det enklere å få tak i arbeidskraft",
+   "url": "https://www.regjeringen.no/no/aktuelt/startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/id3198614/"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter",
+   "url": "https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Utenriksdepartementet innfører reiseadvarsel for Cuba",
+   "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-innforer-reiseadvarsel-for-cuba/id3198602/"
+  },
+  {
    "d": "2026-12-28",
    "t": "nyhet",
    "ministry": "hod",
@@ -15367,75 +15402,15 @@
    "committee": "Familie- og kulturkomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200292"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200421",
-   "title": "Lavere bompenger på E39 Mandal–Kristiansand",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Vedtatt: 53 for, 47 mot.",
-   "committee": "Samferdselskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200421"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200385",
-   "title": "Riksrevisjonen: Felles IKT-tjenester for departementene",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Kontroll- og konstitusjonskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200385"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200364",
-   "title": "Rammebetingelser for entusiastkjøretøy",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Vedtatt: 68 for, 32 mot.",
-   "committee": "Samferdselskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200364"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200365",
-   "title": "Øke vektgrensen for førerkortklasse B",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Ikke vedtatt: 44 for, 56 mot.",
-   "committee": "Samferdselskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200365"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200382",
-   "title": "Et nasjonalt trafikklyssystem for trygge skoleveier",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Ikke vedtatt: 14 for, 86 mot.",
-   "committee": "Samferdselskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200382"
   }
  ],
  "status": {
-  "ranAt": "2026-12-28T14:52:48.752Z",
+  "ranAt": "2026-12-29T12:42:39.328Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 0
+  "newEvents": 5
  },
  "tema": {
   "tema": [
