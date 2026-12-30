@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "gov": {
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Nå kan du stå på flere fastlege-ventelister samtidig",
+      "date": "2026-12-30",
+      "url": "https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/"
+     },
+     {
       "title": "Regjeringen innfører strengere regulering av solarium",
       "date": "2026-12-29",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/"
@@ -377,11 +382,6 @@
       "title": "Nær full uttelling av investeringstilskudd til heldøgns omsorgsplasser i 2026",
       "date": "2026-12-28",
       "url": "https://www.regjeringen.no/no/aktuelt/ny-nar-full-uttelling-av-investeringstilskudd-til-heldogns-omsorgsplasser-i-2026side/id3198548/"
-     },
-     {
-      "title": "Endringar i lovar og forskrifter frå 1. januar 2027 frå Helse- og omsorgsdepartementet",
-      "date": "2026-12-18",
-      "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-forskrifter-fra-1.-januar-2027-fra-helse-og-omsorgsdepartementet/id3197592/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -417,6 +417,11 @@
     ],
     "news": [
      {
+      "title": "Lovfester generell bevæpning av politiet",
+      "date": "2026-12-30",
+      "url": "https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/"
+     },
+     {
       "title": "Mer effektive inndragningsregler settes i kraft fra årsskiftet",
       "date": "2026-12-28",
       "url": "https://www.regjeringen.no/no/aktuelt/mer-effektive-inndragningsregler-settes-i-kraft-fra-arsskiftet/id3198556/"
@@ -425,11 +430,6 @@
       "title": "Veiledning om kommunenes håndtering av innsynskrav",
       "date": "2026-12-23",
       "url": "https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/"
-     },
-     {
-      "title": "Ny norsk dommer ved Den europeiske menneskerettsdomstolen – innstilling fra innstillingskomiteen",
-      "date": "2026-12-23",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-norsk-dommer-ved-den-europeiske-menneskerettsdomstolen-innstilling-fra-innstillingskomiteen/id3198462/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/jd/id463/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10100,6 +10100,20 @@
  },
  "nytt": [
   {
+   "d": "2026-12-30",
+   "t": "nyhet",
+   "ministry": "hod",
+   "title": "Nå kan du stå på flere fastlege-ventelister samtidig",
+   "url": "https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "nyhet",
+   "ministry": "jd",
+   "title": "Lovfester generell bevæpning av politiet",
+   "url": "https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/"
+  },
+  {
    "d": "2026-12-29",
    "t": "nyhet",
    "ministry": "aid",
@@ -15378,39 +15392,15 @@
    "committee": "Finanskomiteen",
    "ministry": "",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200349"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200332",
-   "title": "Representantforslag regulering av prediksjonsmarkeder og styrket tilsyn",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Vedtatt: 85 for, 15 mot.",
-   "committee": "Familie- og kulturkomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200332"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200292",
-   "title": "En kjønnsnøytral likestillings- og diskrimineringslov",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Vedtatt: 51 for, 49 mot.",
-   "committee": "Familie- og kulturkomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200292"
   }
  ],
  "status": {
-  "ranAt": "2026-12-29T12:42:39.328Z",
+  "ranAt": "2026-12-30T11:57:32.948Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 5
+  "newEvents": 2
  },
  "tema": {
   "tema": [
