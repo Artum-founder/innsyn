@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "gov": {
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -82,6 +82,11 @@
     ],
     "news": [
      {
+      "title": "Uføre slipper å betale egenandel for legemidler på blå resept",
+      "date": "2026-12-31",
+      "url": "https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/"
+     },
+     {
       "title": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
       "date": "2026-12-29",
       "url": "https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/"
@@ -90,11 +95,6 @@
       "title": "Utenforskap rammer oftere de uten fullført videregående",
       "date": "2026-12-23",
       "url": "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/"
-     },
-     {
-      "title": "Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste",
-      "date": "2026-12-21",
-      "url": "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/aid/id165/",
@@ -369,6 +369,11 @@
     ],
     "news": [
      {
+      "title": "Uføre slipper å betale egenandel for legemidler på blå resept",
+      "date": "2026-12-31",
+      "url": "https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/"
+     },
+     {
       "title": "Nå kan du stå på flere fastlege-ventelister samtidig",
       "date": "2026-12-30",
       "url": "https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/"
@@ -377,11 +382,6 @@
       "title": "Regjeringen innfører strengere regulering av solarium",
       "date": "2026-12-29",
       "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/"
-     },
-     {
-      "title": "Nær full uttelling av investeringstilskudd til heldøgns omsorgsplasser i 2026",
-      "date": "2026-12-28",
-      "url": "https://www.regjeringen.no/no/aktuelt/ny-nar-full-uttelling-av-investeringstilskudd-til-heldogns-omsorgsplasser-i-2026side/id3198548/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/hod/id421/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10100,6 +10100,13 @@
  },
  "nytt": [
   {
+   "d": "2026-12-31",
+   "t": "nyhet",
+   "ministry": "aid",
+   "title": "Uføre slipper å betale egenandel for legemidler på blå resept",
+   "url": "https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/"
+  },
+  {
    "d": "2026-12-30",
    "t": "nyhet",
    "ministry": "hod",
@@ -15380,22 +15387,10 @@
    "committee": "Finanskomiteen",
    "ministry": "fin",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200373"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200349",
-   "title": "Endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Finanskomiteen",
-   "ministry": "",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200349"
   }
  ],
  "status": {
-  "ranAt": "2026-12-30T11:57:32.948Z",
+  "ranAt": "2026-12-31T12:25:53.978Z",
   "refreshed": [
    "storting",
    "nyheter"
