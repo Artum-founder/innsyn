@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "gov": {
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "primeMinister": "Jonas Gahr Støre (Ap)",
   "government": "Regjeringen Støre: ren Arbeiderparti-regjering (mindretallsregjering). Utnevnt 14. oktober 2021 som Ap/Sp-koalisjon; Senterpartiet gikk ut 4. februar 2025. Ap fortsatte etter stortingsvalget 8. september 2025. Siste regjeringsendring 11. september 2026 (nye statsråder: Kamzy Gunaratnam, samferdsel; Torgeir Micaelsen, digitalisering og forvaltning; Sigrun Aasland, klima og miljø; Eileen Fugelsnes, forskning og høyere utdanning). 20 statsråder inkl. statsministeren, 16 departementer + SMK.",
   "governmentQuarter": "Nytt regjeringskvartal byggetrinn 1 (rehabilitert Høyblokka, A-blokka mot Akersgata, D-blokka mot Youngstorget) offisielt åpnet 13. april 2026 med SMK og seks departementer (JD, DFD, NFD, KLD, UD, KUD). Byggetrinn 2 ventes ferdig 2029, da flere departementer flytter inn.",
@@ -82,6 +82,11 @@
     ],
     "news": [
      {
+      "title": "Stadig flere ukrainere i jobb – kommunene i nord leder an",
+      "date": "2026-12-31",
+      "url": "https://www.regjeringen.no/no/aktuelt/stadig-flere-ukrainere-i-jobb-kommunene-i-nord-leder-an/id3198647/"
+     },
+     {
       "title": "Uføre slipper å betale egenandel for legemidler på blå resept",
       "date": "2026-12-31",
       "url": "https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/"
@@ -90,11 +95,6 @@
       "title": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
       "date": "2026-12-29",
       "url": "https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/"
-     },
-     {
-      "title": "Utenforskap rammer oftere de uten fullført videregående",
-      "date": "2026-12-23",
-      "url": "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/aid/id165/",
@@ -716,6 +716,11 @@
     ],
     "news": [
      {
+      "title": "Vinterturismen er i full gang: Nå kan flere kommuner begynne å kreve inn besøksbidrag",
+      "date": "2027-01-01",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-side14/id3198662/"
+     },
+     {
       "title": "Fjerner gruppene i CO2-kompensasjonsordningen for fiskeflåten",
       "date": "2026-12-22",
       "url": "https://www.regjeringen.no/no/aktuelt/fjerner-gruppene-i-co2-kompensasjonsordningen-for-fiskeflaten/id3198491/"
@@ -724,11 +729,6 @@
       "title": "Regulering av fangst av snøkrabbe i 2027",
       "date": "2026-12-22",
       "url": "https://www.regjeringen.no/no/aktuelt/regulering-av-fangst-av-snokrabbe-i-2027/id3198488/"
-     },
-     {
-      "title": "Regulering av norsk vårgytande sild for 2027",
-      "date": "2026-12-22",
-      "url": "https://www.regjeringen.no/no/aktuelt/regulering-av-norsk-vargytande-sild-for-2027/id3198490/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/nfd/id709/",
@@ -764,6 +764,11 @@
     ],
     "news": [
      {
+      "title": "109 personer mistet livet i trafikken i 2026",
+      "date": "2027-01-01",
+      "url": "https://www.regjeringen.no/no/aktuelt/ulykkestall-2026/id3198659/"
+     },
+     {
       "title": "Endringer i lover og forskrifter fra 1. januar 2027 fra Samferdselsdepartementet",
       "date": "2026-12-18",
       "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2027-fra-samferdselsdepartementet/id3197913/"
@@ -772,11 +777,6 @@
       "title": "Forventer at matbudbransjen også betaler bompenger",
       "date": "2026-12-14",
       "url": "https://www.regjeringen.no/no/aktuelt/forventer-at-matbudbransjen-ogsa-betaler-bompenger/id3197047/"
-     },
-     {
-      "title": "Strakstiltak skal gjøre togtilbudet best mulig for flest mulig",
-      "date": "2026-12-11",
-      "url": "https://www.regjeringen.no/no/aktuelt/strakstiltak-skal-gjore-togtilbudet-best-mulig-for-flest-mulig/id3196829/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/sd/id791/",
@@ -817,19 +817,19 @@
     ],
     "news": [
      {
+      "title": "Frihandelsavtalen med Thailand har trådt i kraft",
+      "date": "2027-01-01",
+      "url": "https://www.regjeringen.no/no/aktuelt/frihandelsavtalen-med-thailand-har-tradt-i-kraft/id3198658/"
+     },
+     {
+      "title": "Norge overtar lederskapet i OSSE i 2027",
+      "date": "2026-12-31",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-overtar-lederskapet-i-osse-i-2027/id3198642/"
+     },
+     {
       "title": "Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter",
       "date": "2026-12-29",
       "url": "https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/"
-     },
-     {
-      "title": "Utenriksdepartementet innfører reiseadvarsel for Cuba",
-      "date": "2026-12-28",
-      "url": "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-innforer-reiseadvarsel-for-cuba/id3198602/"
-     },
-     {
-      "title": "Uttalelse fra utenriksministeren om USAs angrep på Cuba",
-      "date": "2026-12-28",
-      "url": "https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksministeren-om-usas-angrep-pa-cuba/id3198599/"
      }
     ],
     "url": "https://www.regjeringen.no/no/dep/ud/id833/",
@@ -904,7 +904,7 @@
   ]
  },
  "storting": {
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "session": "2026-2027",
   "sources": [
    "https://data.stortinget.no/eksport/saker?sesjonid=2026-2027",
@@ -10100,6 +10100,41 @@
  },
  "nytt": [
   {
+   "d": "2027-01-01",
+   "t": "nyhet",
+   "ministry": "nfd",
+   "title": "Vinterturismen er i full gang: Nå kan flere kommuner begynne å kreve inn besøksbidrag",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-side14/id3198662/"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "nyhet",
+   "ministry": "sd",
+   "title": "109 personer mistet livet i trafikken i 2026",
+   "url": "https://www.regjeringen.no/no/aktuelt/ulykkestall-2026/id3198659/"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Frihandelsavtalen med Thailand har trådt i kraft",
+   "url": "https://www.regjeringen.no/no/aktuelt/frihandelsavtalen-med-thailand-har-tradt-i-kraft/id3198658/"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "nyhet",
+   "ministry": "aid",
+   "title": "Stadig flere ukrainere i jobb – kommunene i nord leder an",
+   "url": "https://www.regjeringen.no/no/aktuelt/stadig-flere-ukrainere-i-jobb-kommunene-i-nord-leder-an/id3198647/"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "nyhet",
+   "ministry": "ud",
+   "title": "Norge overtar lederskapet i OSSE i 2027",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-overtar-lederskapet-i-osse-i-2027/id3198642/"
+  },
+  {
    "d": "2026-12-31",
    "t": "nyhet",
    "ministry": "aid",
@@ -15347,55 +15382,15 @@
    "ministry": "fin",
    "title": "Høring om arkivlovas anvendelse på Norges Bank",
    "url": "https://www.regjeringen.no/no/aktuelt/horing-om-arkivlovas-anvendelse-pa-norges-bank/id3193484/"
-  },
-  {
-   "d": "2026-11-18",
-   "t": "nyhet",
-   "ministry": "kdd",
-   "title": "Enklare reglar for bygging i område med overvaka fjellparti",
-   "url": "https://www.regjeringen.no/no/aktuelt/enklare-reglar-for-bygging-i-omrade-med-overvaka-fjellparti/id3193376/"
-  },
-  {
-   "d": "2026-11-18",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Presseinformasjon: Utviklingsministeren deltek på helsetoppmøte i Etiopia",
-   "url": "https://www.regjeringen.no/no/aktuelt/utviklingsministeren-deltek-pa-helsetoppmote-i-etiopia/id3193572/"
-  },
-  {
-   "d": "2026-11-18",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Noreg bidreg til oppreising for Ukraina og offera for krigen",
-   "url": "https://www.regjeringen.no/no/aktuelt/noreg-bidreg-til-oppreising-for-ukraina-og-offera-for-krigen/id3193506/"
-  },
-  {
-   "d": "2026-11-18",
-   "t": "nyhet",
-   "ministry": "ud",
-   "title": "Utanriksministeren i Brussel: Vil styrkje EØS-arbeidet for å ta vare på norske interesser",
-   "url": "https://www.regjeringen.no/no/aktuelt/vil-styrkje-eos-arbeidet-for-a-ta-vare-pa-norske-interesser/id3193498/"
-  },
-  {
-   "d": "2026-11-17",
-   "t": "vedtak",
-   "id": "200373",
-   "title": "Forenkling av regnskapsloven",
-   "from": "til_behandling",
-   "to": "behandlet",
-   "outcome": "Enstemmig vedtatt.",
-   "committee": "Finanskomiteen",
-   "ministry": "fin",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200373"
   }
  ],
  "status": {
-  "ranAt": "2026-12-31T12:25:53.978Z",
+  "ranAt": "2027-01-01T12:54:27.605Z",
   "refreshed": [
    "storting",
    "nyheter"
   ],
-  "newEvents": 2
+  "newEvents": 5
  },
  "tema": {
   "tema": [
